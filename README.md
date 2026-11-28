@@ -421,8 +421,7 @@
         El Sprint Planning 2, el Sprint Review y las entrevistas de validación sirvieron para explicar el avance del producto, los despliegues y los hallazgos de usabilidad de forma entendida por todo el equipo.
         <br>
         <b>TB2</b><br>
-        <b>Castro Pariona Jefferson Ernesto</b><br>
-        Mi participación en el Sprint 3 fortaleció la comunicación oral al presentar los avances finales de la landing page, explicar las evidencias de validación y relacionar las decisiones de implementación con los objetivos del proyecto. Esto permitió comunicar el estado de la solución de manera clara durante las reuniones y revisiones del entregable.
+        La participación durante el Sprint 3 fortaleció la comunicación oral al presentar los avances finales de la landing page, explicar las evidencias de validación y relacionar las decisiones de implementación con los objetivos del proyecto. Esto permitió comunicar el estado de la solución de manera clara durante las reuniones y revisiones del entregable.
       </td>
     </tr>
     <tr>
@@ -493,8 +492,7 @@
         El Sprint 2, las entrevistas de validación y los videos dejaron por escrito el avance del producto, las pruebas, el despliegue y la evaluación con usuarios para un lector que no participó en el sprint.
         <br>
         <b>TB2</b><br>
-        <b>Castro Pariona Jefferson Ernesto</b><br>
-        Mi aporte escrito durante el Sprint 3 permitió consolidar la documentación final de la landing page, las evidencias de validación y los Student Outcome. La revisión y organización de estos contenidos ayudó a presentar el cierre del proyecto de forma ordenada, coherente y comprensible para diferentes rangos de audiencia.
+        El aporte escrito durante el Sprint 3 permitió consolidar la documentación final de la landing page, las evidencias de validación y los Student Outcome. La revisión y organización de estos contenidos ayudó a presentar el cierre del proyecto de forma ordenada, coherente y comprensible para diferentes rangos de audiencia.
       </td>
     </tr>
   </tbody>
