@@ -407,6 +407,10 @@
         Participó en el Sprint Planning 2 y coordinó con el equipo las decisiones de los web services, su documentación y su nueva versión desplegada.<br>
         <b>Guerrero Vasquez Jhon Danny</b><br>
         Participó en las reuniones de coordinación y presentó la validación de la nueva versión del frontend, de la landing page y de las demás aplicaciones del alcance.<br>
+        <br>
+        <b>TB2</b><br>
+        <b>Castro Pariona Jefferson Ernesto</b><br>
+        Durante el Sprint 3, participé en las reuniones de coordinación y comuniqué los avances finales de la landing page y de los entregables del proyecto. También aporté en la revisión de las evidencias y en la presentación de las decisiones tomadas a partir de las pruebas y la validación, ayudando a explicar con claridad el estado final de la solución.<br>
       </td>
       <td>
         <b>AV1</b><br>
@@ -415,6 +419,10 @@
         El Sprint Planning y las reuniones de seguimiento sirvieron para acordar alcance, diseño e implementación, y dejar esas decisiones entendidas por todo el equipo.<br>
         <b>AV2</b><br>
         El Sprint Planning 2, el Sprint Review y las entrevistas de validación sirvieron para explicar el avance del producto, los despliegues y los hallazgos de usabilidad de forma entendida por todo el equipo.
+        <br>
+        <b>TB2</b><br>
+        <b>Castro Pariona Jefferson Ernesto</b><br>
+        Mi participación en el Sprint 3 fortaleció la comunicación oral al presentar los avances finales de la landing page, explicar las evidencias de validación y relacionar las decisiones de implementación con los objetivos del proyecto. Esto permitió comunicar el estado de la solución de manera clara durante las reuniones y revisiones del entregable.
       </td>
     </tr>
     <tr>
@@ -471,6 +479,10 @@
         Documentó los web services del Sprint 2, su documentación en Swagger y la evidencia de la nueva versión desplegada.<br>
         <b>Guerrero Vasquez Jhon Danny</b><br>
         Documentó la validación de la nueva versión del frontend, de la landing page y de las demás aplicaciones del alcance, y colaboró en la actualización de los Student Outcome.<br>
+        <br>
+        <b>TB2</b><br>
+        <b>Castro Pariona Jefferson Ernesto</b><br>
+        Durante el Sprint 3, documenté los avances finales de la landing page y colaboré en la actualización del informe, especialmente en las evidencias de validación y en la sección Student Outcome. Además, revisé la coherencia entre los artefactos, el producto y los objetivos del entregable para que la información pudiera ser comprendida por lectores que no participaron directamente en el desarrollo.<br>
       </td>
       <td>
         <b>AV1</b><br>
@@ -479,6 +491,10 @@
         Los capítulos V y VI, con los ajustes de I y II, dejaron por escrito el diseño, las pruebas y el despliegue para un lector que no vio el código.<br>
         <b>AV2</b><br>
         El Sprint 2, las entrevistas de validación y los videos dejaron por escrito el avance del producto, las pruebas, el despliegue y la evaluación con usuarios para un lector que no participó en el sprint.
+        <br>
+        <b>TB2</b><br>
+        <b>Castro Pariona Jefferson Ernesto</b><br>
+        Mi aporte escrito durante el Sprint 3 permitió consolidar la documentación final de la landing page, las evidencias de validación y los Student Outcome. La revisión y organización de estos contenidos ayudó a presentar el cierre del proyecto de forma ordenada, coherente y comprensible para diferentes rangos de audiencia.
       </td>
     </tr>
   </tbody>
