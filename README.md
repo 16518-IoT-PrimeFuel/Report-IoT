@@ -57,7 +57,7 @@
 </div>
 <div align="center">
   <p><strong>Período 202620</strong></p>
-  <p><strong>Noviembre 2026</strong></p>
+  <p><strong>Diciembre 2026</strong></p>
 </div>
 
 ## Registro de Versiones del Informe
@@ -99,6 +99,16 @@
         FullTank Team
       </td>
       <td>Actualización del informe para el Sprint Review de la semana 12: evidencia del Sprint 2, entrevistas de validación, videos About-the-Product y About-the-Team, corrección de artefactos previos y registro de las nuevas versiones desplegadas de la landing page, las aplicaciones web y las demás aplicaciones del alcance.</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>TB2</td>
+      <td>28/11/26</td>
+      <td>
+        FullTank Team
+      </td>
+      <td>Entrega final del proyecto: Final Project Final Documentation Report, Final Project Final Keynote, Final Project Final Individual Member Performance Report (by Team Leader) y archivo .zip con los archivos complementarios correspondientes, como videos, proyectos de software y documentos adicionales. Se actualizó el Registro de Versiones del Informe, el Project Report Collaboration Insights y la sección Student Outcome; se corrigieron y mejoraron los artefactos previamente presentados; se desplegaron las versiones finales de las aplicaciones del alcance; se incorporaron la versión final y las evidencias de la conclusión del ciclo de vida y del proyecto en todos los capítulos; se publicaron las versiones finales de los videos About-the-Product y About-the-Team; se agregó la sección 6.2.3. Sprint 3; y se completaron las secciones finales de Conclusiones, Bibliografía y Anexos.</td>
     </tr>
   </tbody>
 </table>
