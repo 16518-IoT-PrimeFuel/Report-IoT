@@ -1,6 +1,6 @@
 # Capítulo VI: Product Implementation, Validation & Deployment
 
-Este capítulo describe cómo se construyó, probó y desplegó FullTank durante el Sprint 1. El alcance del sprint es la **landing page**, la **aplicación web** y los **web services** (backend). La aplicación móvil no forma parte de este sprint. Los datos de este capítulo salen de los repositorios de la organización [16518-IoT-PrimeFuel](https://github.com/16518-IoT-PrimeFuel) en GitHub.
+Este capítulo describe cómo se construyó, probó y desplegó FullTank durante los Sprints 1 a 3. El Sprint 1 abarca la **landing page**, la **aplicación web** y los **web services** (backend); el Sprint 2 los amplía e incorpora la **Fog API** para la telemetría del tanque; y el Sprint 3 suma el rol operario y las mejoras de la **aplicación móvil** y la aplicación web. Los datos de este capítulo salen de los repositorios de la organización [16518-IoT-PrimeFuel](https://github.com/16518-IoT-PrimeFuel) en GitHub.
 
 ## 6.1. Software Configuration Management
 
@@ -1242,7 +1242,7 @@ Los conteos de `backend` y `landing-page` coinciden con los de la rama `main`. L
 - **Informe.** `Report-IoT` suma 40 commits distintos de seis usuarios.
 - **Sin asociación.** El usuario `Feli386` tiene 7 commits en `Report-IoT`, pero el informe no lo asocia a ningún integrante; falta confirmar quién es.
 
-**Colaboración en el informe.** El informe se elabora en el repositorio [Report-IoT](https://github.com/16518-IoT-PrimeFuel/Report-IoT) con GitFlow: `main` es la rama estable, `develop` integra el trabajo y cada integrante tiene una rama propia (`alberto`, `jeff`, `jefferson`, `joseph`, `katherine`, `Carlos`, `Schneider`), además de `fix/tb1` para las correcciones del TB1. Entre el 05/10/2026 y el 09/11/2026 el repositorio registra 40 commits distintos en todas sus ramas: Samuel Bonifacio 18, Katherine Mejia 7, `Feli386` 7, Schneider Delgado 3, Alberto Ponce 3 y Carlos Lopez 2. Los commits del 05/10 al 09/10 cierran el TB1; los de `develop` del 09/11/2026 incorporan la evidencia del Sprint 2, este apartado y el registro de versiones. Lo descrito coincide con la fila AV2 del Registro de Versiones del Informe.
+**Colaboración en el informe.** El informe se elabora en el repositorio [Report-IoT](https://github.com/16518-IoT-PrimeFuel/Report-IoT) con GitFlow: `main` es la rama estable, `develop` integra el trabajo y cada integrante tiene una rama propia (`alberto`, `jeff`, `jefferson`, `joseph`, `katherine`, `Carlos`, `Schneider`), además de `fix/tb1` para las correcciones del TB1. Entre el 05/10/2026 y el 09/11/2026 el repositorio registra 40 commits distintos en todas sus ramas: Samuel Bonifacio 18, Katherine Mejia 7, `Feli386` 7, Schneider Delgado 3, Alberto Ponce 3 y Carlos Lopez 2. Los commits del 05/10 al 09/10 cierran el TB1; los de `develop` del 09/11/2026 incorporan la evidencia del Sprint 2, esta sección y el registro de versiones. Lo descrito coincide con la fila AV2 del Registro de Versiones del Informe.
 
 A la fecha de la captura, `develop` está adelantada 4 commits respecto de `main`, y la rama `katherine` tiene un *pull request* abierto (#4), por lo que el AV2 aún no se fusionó en `main`. La gráfica *Contributors* de GitHub solo cubre `main`, por lo que no refleja ese trabajo; el conteo por integrante sale del historial de todas las ramas. En `Report-IoT` no hay commits de Jefferson Castro ni de Joseph Rodriguez; la rúbrica pide que todos participen en el informe, y el equipo debe corregirlo en la siguiente entrega.
 
@@ -1277,12 +1277,314 @@ Las figuras siguientes son las gráficas de *Insights > Contributors* de cada re
 Los totales de GitHub no coinciden con los de la tabla porque la gráfica excluye los commits de fusión y se calcula por semanas naturales (de domingo a sábado) con el rango del 04/10/2026 al 08/11/2026 que GitHub aplicó a la consulta; la tabla cuenta todos los commits del historial entre el 05/10/2026 y el 09/11/2026. En `frontend`, la gráfica muestra 14 commits frente a los 25 de la tabla; no se verificó la causa de esa diferencia. La gráfica de `Report-IoT` no incluye los commits de `develop`, `fix/tb1` ni de las ramas personales.
 
 
-#### 6.3. Validation Interviews
+### 6.2.3. Sprint 3
 
-Pendiente: no hay diseño, registros ni evaluaciones heurísticas de entrevistas de validación en el repositorio.
+El Sprint 3 cubre el período del 09/11/2026 al 28/11/2026. Esta sección se elaboró a partir del historial de GitHub y de la documentación versionada en los repositorios. Los datos de planificación que no constan en ellos figuran como `Por completar`.
+
+#### 6.2.3.1. Sprint Planning 3
+
+| Campo | Valor |
+|---|---|
+| Sprint # | Sprint 3 |
+| **Sprint Planning Background** | |
+| Date | `Por completar` (período del Sprint: 09/11/2026 – 28/11/2026) |
+| Time | `Por completar` |
+| Location | `Por completar` |
+| Prepared By | `Por completar` |
+| Attendees (to planning meeting) | `Por completar` |
+| Sprint 2 Review Summary | Según la sección 6.2.2, el Sprint 2 (05/10/2026 – 08/11/2026) entregó cambios en los web services, la aplicación web, la landing page y la Fog API. Quedaron pendientes una dirección pública para la Fog API, la integración de la aplicación móvil en `main` y su despliegue, y la participación de todos los integrantes en la implementación. |
+| Sprint 2 Retrospective Summary | `Por completar` |
+| **Sprint Goal & User Stories** | |
+| Sprint 3 Goal | *Our focus is on* dar al conductor operario su propio flujo de entregas en la aplicación móvil, alinear la aplicación móvil con la API y reforzar el monitoreo y el control de pedidos en la aplicación web. *We believe it delivers* una entrega registrada desde el campo, con receptor y alertas, y una operación con mayor visibilidad para el distribuidor logístico de combustible y sus compradores. *This will be confirmed when* un distribuidor otorga acceso a un conductor, este completa una entrega asignada desde la aplicación móvil y el cambio de estado queda registrado en la plataforma. |
+| Sprint 3 Velocity | `Por completar` |
+| Sum of Story Points | `Por completar` |
+
+#### 6.2.3.2. Aspect Leaders and Collaborators
+
+Los aspectos del Sprint 3 son el rol operario (web services y móvil), la alineación de la aplicación móvil con la API, la aplicación web y el informe. La matriz indica quién lideró (L) y quién colaboró (C); se elaboró a partir de los autores de los commits y de las fusiones del período, y debe confirmarse con el equipo.
+
+| Team Member (Last Name, First Name) | GitHub Username | Rol operario (web services y móvil) | Aplicación móvil y API | Web Application | Informe |
+|---|---|:---:|:---:|:---:|:---:|
+| Bonifacio Jaramillo, Samuel Jesus | samuelbonifacio015 | C | — | C | C |
+| Castro Pariona, Jefferson Ernesto | JeffersonCastroPariona | — | — | — | L |
+| Mejia Aliaga, Katherine Maryory | KathMJ | — | — | — | `Por completar` |
+| Ponce Perales, Alberto Alejandro | aponceperales | L | — | — | `Por completar` |
+| Delgado Carrasco, Schneider Carlos Alberto | schneiderdc | — | — | C | — |
+| Lopez Goitia, Carlos Alberto | CarlosAlb101 | — | — | L | — |
+| Rodriguez Parco, Joseph Pablo | eJosR-Coding | — | L | — | C |
+| Guerrero Vasquez, Jhon Danny | `Por completar` | — | — | — | `Por completar` |
+
+#### 6.2.3.3. Sprint Backlog 3
+
+El objetivo del sprint es completar el flujo del conductor operario y mejorar las aplicaciones web y móvil. Las tareas se derivan de los commits integrados en `main`, por lo que figuran como Done. La relación con las historias de usuario del Product Backlog (sección 3.3) se asignó según la funcionalidad de cada commit; las tareas sin historia figuran con «—». Las estimaciones no constan en los repositorios. La captura y el enlace del tablero del Sprint 3 quedan `Por completar`.
+
+| Story Id | Story Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|:---:|---|---|
+| US-45 | Gestionar conductores | S3-T01 | Rol y cuenta de operario | Web services: rol `ROLE_OPERATOR` y endpoint para que el distribuidor otorgue acceso a un conductor (`77f4416`, `1ecc1e7`). | `Por completar` | Alberto Ponce | Done |
+| US-12 / US-13 | Marcar pedido como despachado / Cerrar pedido | S3-T02 | Entregas del operario | Web services: consulta de entregas propias, transiciones de la entrega y nombre del receptor (`a0bf728`). | `Por completar` | Alberto Ponce | Done |
+| US-54 | Recibir alertas de operación | S3-T03 | Notificaciones al conductor | Web services: aviso al conductor ante la asignación y la cancelación de una entrega (`46fec76`). | `Por completar` | Alberto Ponce | Done |
+| — | Documentación de la API | S3-T04 | Ledger REST y OpenAPI | Resincronizar el ledger REST y documentar los endpoints del operario (`a6d12c0`, `4575f6d`). | `Por completar` | Alberto Ponce | Done |
+| US-15 | Iniciar sesión | S3-T05 | Ruteo por rol operario | Móvil: dirigir `ROLE_OPERATOR` a su área con protección de rutas (`e3cc831`). | `Por completar` | Alberto Ponce | Done |
+| US-12 / US-13 | Marcar pedido como despachado / Cerrar pedido | S3-T06 | Pantallas del operario | Móvil: modelo y adaptadores de la API, lista y detalle de entregas, lista de verificación de seguridad, incidentes y reglas de cierre (`787f9a5`, `6410316`, `5b44d84`, `4e4b2b3`). | `Por completar` | Alberto Ponce | Done |
+| US-54 | Recibir alertas de operación | S3-T07 | Alertas del operario | Móvil: consulta periódica de notificaciones, pantalla de alertas y barra de navegación (`5b44d84`, `4e4b2b3`, `bbd5185`). | `Por completar` | Alberto Ponce | Done |
+| — | Identidad visual | S3-T08 | Tema y tipografía | Móvil: alinear colores y tipografía corporativos (`c780b29`). | `Por completar` | Joseph Rodriguez | Done |
+| US-15 / US-16 / US-40 / US-41 | Acceso y registro | S3-T09 | Autenticación con la API | Móvil: flujos autenticados, registro, recuperación de contraseña y rutas según el rol (`199d87e`, `37076c3`, `f8f08f6`, `7635381`, `1522257`). | `Por completar` | Joseph Rodriguez | Done |
+| US-05 | Registrar pedido de contingencia | S3-T10 | Reposición y pedidos | Móvil: enviar la reposición por la API y retirar las acciones que el backend no respalda (`29b5df1`, `a28fde5`). | `Por completar` | Joseph Rodriguez | Done |
+| US-24 | Editar datos de perfil | S3-T11 | Perfil de empresa | Móvil: cargar y guardar el perfil de empresa y conectar las acciones de seguridad (`a7407c2`). | `Por completar` | Joseph Rodriguez | Done |
+| US-31 / US-47 | Ver listado de empresas / Ver Dashboard principal del proveedor | S3-T12 | Inicio y clientes | Móvil: cifras del inicio y lista de clientes del distribuidor desde la API (`b8d7d76`, `7ab3aa0`). | `Por completar` | Joseph Rodriguez | Done |
+| — | Seguimiento del trabajo móvil | S3-T13 | Evidencia de verificación | Móvil: registrar el avance y la verificación de las tareas (`72af247`, `1e72c2d`, `988fe14`, `944a04b`). | `Por completar` | Joseph Rodriguez | Done |
+| US-51 | Asociar tanque y dispositivo IoT | S3-T14 | Indicador 3D del tanque | Web: componente WebGL que muestra el nivel del tanque (`0457aaa`). | `Por completar` | Samuel Bonifacio | Done |
+| — | Monitoreo de telemetría | S3-T15 | Tablero MQTT en tiempo real | Web: vista `/mqtt-monitor` con historial por *topic*, validación de lecturas y exportación a CSV (`ead041d`). | `Por completar` | Carlos Lopez | Done |
+| US-18 | Ver resumen de pedidos (Solicitante) | S3-T16 | Estados del pedido en el tablero | Web: gráfico del comprador con las etapas del flujo (`2d1f15b`, `19124d0`). | `Por completar` | Carlos Lopez | Done |
+| US-10 | Ver pedidos pendientes | S3-T17 | Filtros de solicitudes | Web: filtro por rango de fecha de entrega y por cliente (`8381241`). | `Por completar` | Carlos Lopez | Done |
+| US-07 / US-49 | Confirmar recepción / Asignar recursos a despacho | S3-T18 | Propiedad de la orden | Web: exigir la propiedad de la orden para confirmar, cancelar, recibir o asignar (`5ac0db9`, `350c6db`). | `Por completar` | Carlos Lopez | Done |
+| US-31 | Ver listado de empresas | S3-T19 | Mapa de tanques | Web: marcadores para direcciones de baja confianza, pruebas de ubicación y vista previa de desarrollo (`3b29f56`, `0670897`, `7929aa0`). | `Por completar` | Carlos Lopez, Schneider Delgado | Done |
+| US-47 | Ver Dashboard principal del proveedor | S3-T20 | Solicitudes rechazadas | Web: indicador de solicitudes rechazadas en el tablero (`396a364`). | `Por completar` | Schneider Delgado | Done |
+| — | Informe | S3-T21 | Documentación del informe | Video About-the-Product, evidencia móvil, Registro de Versiones y Student Outcome (`cbcf78c`, `d980e74`, `7dc55cc`, `42a5a00`, `2a89ac9`). | `Por completar` | Samuel Bonifacio, Joseph Rodriguez, Jefferson Castro | Done |
+
+#### 6.2.3.4. Development Evidence for Sprint Review
+
+En el período se integraron en `main` el rol operario en los web services y en la aplicación móvil, la alineación de la aplicación móvil con la API y las mejoras de la aplicación web. La landing page no registra commits entre el 09/11/2026 y el 28/11/2026. Las tablas incluyen los commits de la rama `main` sin los de fusión; las fechas son las de cada commit en hora de Lima. Los commits de documentación del 09/11/2026 en `Report` cierran la entrega AV2 y se describen en 6.2.2.9.
+
+**Web Services** (https://github.com/16518-IoT-PrimeFuel/backend)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on | Autor |
+|---|---|---|---|---|---|---|
+| backend | main | a6d12c0 | docs(api-ledger): resync the REST ledger with the live API | — | 27/11/2026 | Alberto Ponce |
+| backend | main | 77f4416 | feat(iam): add ROLE_OPERATOR and operator account registration | — | 27/11/2026 | Alberto Ponce |
+| backend | main | 1ecc1e7 | feat(fleet): let a provider grant operator access to a driver | — | 27/11/2026 | Alberto Ponce |
+| backend | main | a0bf728 | feat(fulfillment): add receiver name and operator deliveries | — | 27/11/2026 | Alberto Ponce |
+| backend | main | 46fec76 | feat(notification): notify the assigned driver on assignment and cancellation | — | 27/11/2026 | Alberto Ponce |
+| backend | main | 4575f6d | docs: document operator endpoints and update the ledger | — | 27/11/2026 | Alberto Ponce |
+
+**Mobile Application** (https://github.com/16518-IoT-PrimeFuel/Mobile-app)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on | Autor |
+|---|---|---|---|---|---|---|
+| Mobile-app | main | c780b29 | feat(mobile): align corporate theme and typography | — | 10/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 199d87e | fix(mobile): align authenticated API workflows | — | 10/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 72af247 | docs(odd): record API parity verification evidence | — | 10/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 37076c3 | fix(auth): route the API sign-up screen | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | f8f08f6 | fix(auth): wire password recovery and reset route | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 7635381 | feat(auth): derive home variant and route guards from session roles | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 1e72c2d | docs(odd): track mobile flow gaps fix progress | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 1522257 | fix(nav): hide provider-only tabs from buyers | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 29b5df1 | fix(inventory): submit restock requests through the replenishment API | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | a7407c2 | fix(account): load and save company profile and wire security actions | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | a28fde5 | fix(orders): remove actions the backend cannot back | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 988fe14 | docs(odd): track T3, T5, T6 completion | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | b8d7d76 | feat(home): load dashboard numbers from the backend | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 7ab3aa0 | feat(customers): list provider customers from the API | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 944a04b | docs(odd): track T7 and T8 completion | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 787f9a5 | feat(operator): add delivery model and operator API adapters | — | 27/11/2026 | Alberto Ponce |
+| Mobile-app | main | 6410316 | feat(operator): add repository contract, API implementation and notification types | — | 27/11/2026 | Alberto Ponce |
+| Mobile-app | main | e3cc831 | feat(auth): route ROLE_OPERATOR to the operator area with role guards | — | 27/11/2026 | Alberto Ponce |
+| Mobile-app | main | 5b44d84 | feat(operator): add mock repository, providers and alerts polling | — | 27/11/2026 | Alberto Ponce |
+| Mobile-app | main | 4e4b2b3 | feat(operator): add operator screens, safety checklist, incidents, closing rules, alerts and bottom navigation | — | 27/11/2026 | Alberto Ponce |
+| Mobile-app | main | bbd5185 | docs(odd): add mobile-operator-app task with evidence | — | 27/11/2026 | Alberto Ponce |
+
+**Web Application** (https://github.com/16518-IoT-PrimeFuel/frontend)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on | Autor |
+|---|---|---|---|---|---|---|
+| frontend | main | 0457aaa | feat(tanks): add 3D tank gauge component with WebGL support | — | 09/11/2026 | Samuel Bonifacio |
+| frontend | main | 3b29f56 | fix(equipment): show map markers for low-confidence Peruvian addresses | Mapbox rates valid Peruvian addresses as low confidence, so every site without stored coordinates was left without a marker. Keep a single plausible street or district match as an approximate location. | 11/11/2026 | Carlos Lopez |
+| frontend | main | ead041d | feat(telemetry): add real-time MQTT monitoring dashboard | New /mqtt-monitor page with its own menu entry. Connects from the browser to a user-provided broker and base topic over WebSocket (mqtt.js), keeps per-topic history in localStorage, discards duplicate or malformed readings, compares received vs expected sends and exports CSV. | 11/11/2026 | Carlos Lopez |
+| frontend | main | 2d1f15b | feat(dashboard): break buyer orders donut into five flow stages | Pending (PENDING), approved (CONFIRMED), dispatched (DISPATCHED, IN_PROGRESS), finished (PENDING_PAYMENT, PAID, DELIVERED) and rejected (CANCELLED) replace the delivered/active/cancelled buckets for buyers. The provider donut is unchanged. | 11/11/2026 | Carlos Lopez |
+| frontend | main | 8381241 | feat(ordering): filter requests by delivery date range and customer | The date range applies to deliveryDate, the only date a request carries (there is no createdAt). The customer filter uses customerAccountId and shows the buyer company name when the provider's client list resolves it. | 11/11/2026 | Carlos Lopez |
+| frontend | main | 5ac0db9 | fix(ordering): require order ownership to confirm, cancel or receive | The order detail offered confirm and cancel on any order reachable by URL, checking only role and status. Buttons and canAct now require the order to belong to the buyer's company (or, for cancel, the provider's company), as payments already did. | 11/11/2026 | Carlos Lopez |
+| frontend | main | 350c6db | fix(ordering): require order ownership to assign a delivery | The assign and reassign actions on the order detail were offered to any provider. canAssign and canReassign now require order.providerId to match the signed-in provider, which also guards openAssignment, reviewAssignment and assign. | 11/11/2026 | Carlos Lopez |
+| frontend | main | 19124d0 | feat(dashboard): keep only delivered orders as finished in buyer donut | PENDING_PAYMENT and PAID move to the dispatched stage: the buyer receives and pays after dispatch, and only DELIVERED closes the order. The CANCELLED bucket is labelled cancelled instead of rejected, since rejection only exists on requests. | 11/11/2026 | Carlos Lopez |
+| frontend | main | 0670897 | test(equipment): add tank map location tests | — | 11/11/2026 | Schneider Delgado |
+| frontend | main | 396a364 | feat(dashboard): add rejected requests indicator | — | 12/11/2026 | Schneider Delgado |
+| frontend | main | 7929aa0 | test(equipment): add development-only tank map preview | — | 12/11/2026 | Schneider Delgado |
+
+**Informe** (https://github.com/16518-IoT-PrimeFuel/Report)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on | Autor |
+|---|---|---|---|---|---|---|
+| Report | main | cbcf78c | docs: add video link for about-the-product | — | 10/11/2026 | Samuel Bonifacio |
+| Report | main | d980e74 | docs(chapter6): add mobile app evidence to 6.2.2.8 | — | 11/11/2026 | Joseph Rodriguez |
+| Report | main | 7dc55cc | docs:addInfoAboutSO-TB2 | — | 28/11/2026 | Jefferson Castro |
+| Report | main | 42a5a00 | docs:updateInfoTB2 | — | 28/11/2026 | Jefferson Castro |
+| Report | main | 2a89ac9 | docs:addInfoAboutVersionsOfReport&Artifacts | — | 28/11/2026 | Jefferson Castro |
+
+**Fusiones del período.**
+
+| Repository | Commit Id | Pull request o fusión | Committed on |
+|---|---|---|---|
+| Mobile-app | 184995a | Pull request #1, `feat/operator-app` (fusionado por Samuel Bonifacio) | 27/11/2026 |
+| Mobile-app | ad80584, ccf76f1, 3b84003 | Ramas `fix/mobile-flow-gaps` | 11/11/2026 |
+| frontend | 947601c | Pull request #3, `fix/tank-map-locations` (fusionado por Samuel Bonifacio) | 12/11/2026 |
+| Report | 27436b5 | Rama `joseph` | 11/11/2026 |
+| Report | 0a0e234 | Pull request #7, `develop` | 12/11/2026 |
+
+Las capturas siguientes muestran el historial de commits en GitHub.
+
+<div align="center">
+  <img src="../assets/chapter-6/sprint-3/commits-backend.png" alt="Commits del repositorio backend del 27/11/2026" width="800"/>
+  <p><em>Figura 6.76: Commits de <code>backend</code> del 27/11/2026: rol operario, entregas, notificaciones y documentación.</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-6/sprint-3/commits-mobile.png" alt="Commits del repositorio Mobile-app del 27/11/2026" width="800"/>
+  <p><em>Figura 6.77: Commits de <code>Mobile-app</code> del 27/11/2026: área del operario y fusión del pull request #1.</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-6/sprint-3/commits-mobile-10-11.png" alt="Commits del repositorio Mobile-app del 10 y 11/11/2026" width="800"/>
+  <p><em>Figura 6.78: Commits de <code>Mobile-app</code> del 10 y 11/11/2026: alineación de la aplicación móvil con la API.</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-6/sprint-3/commits-frontend.png" alt="Commits del repositorio frontend entre el 09/11/2026 y el 28/11/2026" width="800"/>
+  <p><em>Figura 6.79: Commits de <code>frontend</code>: indicador 3D, monitoreo MQTT, tablero, filtros, control de órdenes y mapa.</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-6/sprint-3/commits-report.png" alt="Commits del repositorio del informe entre el 09/11/2026 y el 28/11/2026" width="800"/>
+  <p><em>Figura 6.80: Commits del repositorio del informe en el período.</em></p>
+</div>
+
+#### 6.2.3.5. Testing Suite Evidence for Sprint Review
+
+Las pruebas del sprint son unitarias, de integración y de componentes. Los resultados citados son los que el equipo registró en cada repositorio; no se volvieron a ejecutar para este informe. No hay archivos `.feature` de Gherkin en `backend`, `frontend` ni `Mobile-app`: las pruebas de aceptación BDD quedan `Por completar`.
+
+| Repository | Pruebas del sprint | Clases y comportamientos |
+|---|---|---|
+| backend | `OperatorRoleSignUpTest`, `CurrentUserAccessTest` | Rol `ROLE_OPERATOR`, rechazo del rol en el registro público e identidad del operario. |
+| backend | `DriverAccessControllerTest`, `DriverAccessConcurrencyTest` | Acceso de operario para un conductor, autorización y peticiones simultáneas. |
+| backend | `OperatorDeliveriesControllerTest`, `DeliveryReceiverNameTest` | Entregas propias, transiciones, autorización y nombre del receptor. |
+| backend | `DriverDeliveryNotificationTest` | Notificaciones de asignación y cancelación al conductor. |
+| backend | `ApiLedgerSelfCheckTest`, `OpenApiSnapshotTest` | Coincidencia entre el ledger, la instantánea OpenAPI y las rutas. |
+| Mobile-app | `test/operator_*_test.dart` y pruebas de repositorios y notificaciones | Modelo y API del operario, guardas por rol, lista y detalle de entregas, lista de verificación, incidentes, alertas y navegación. |
+| Mobile-app | `auth_api_parity_test`, `signup_routes_test`, `reset_route_test`, `role_routing_test`, `bottom_nav_roles_test`, `restock_page_test`, `account_profile_security_test`, `home_summary_test`, `provider_customers_test`, entre otras | Flujos de la aplicación móvil conectados a la API. |
+| frontend | `slosh.spec.ts`, `channel-history.spec.ts` | Movimiento del indicador 3D e historial de lecturas MQTT. |
+| frontend | `dashboard.spec.ts`, `request-list.spec.ts`, `order-detail.spec.ts` | Estados del tablero, filtros y control de propiedad de la orden. |
+| frontend | `site-geocoding.spec.ts`, `tank-map.spec.ts` | Geocodificación y ubicación de tanques en el mapa. |
+
+| Repository | Resultado registrado | Fuente |
+|---|---|---|
+| backend | 371 de 371 pruebas sin fallos con `mvnw test` (JDK 26), 4 omitidas por requerir MySQL | `roadmap-checklist.md` (`4575f6d`, 27/11/2026) |
+| Mobile-app | `flutter test`: 144 pruebas, 0 fallos (11/11/2026); 318 pruebas, 0 fallos (27/11/2026). `flutter analyze`: 17 avisos preexistentes | `odd/tasks/mobile-flow-gaps-fix.md` y `odd/tasks/mobile-operator-app.md` |
+| frontend | `Por completar` | Sin ejecución registrada del sprint |
+
+Los commits relacionados con pruebas son:
+
+| Repository | Branch | Commit Id | Commit Message | Committed on |
+|---|---|---|---|---|
+| backend | main | 77f4416 | feat(iam): add ROLE_OPERATOR and operator account registration | 27/11/2026 |
+| backend | main | 1ecc1e7 | feat(fleet): let a provider grant operator access to a driver | 27/11/2026 |
+| backend | main | a0bf728 | feat(fulfillment): add receiver name and operator deliveries | 27/11/2026 |
+| backend | main | 46fec76 | feat(notification): notify the assigned driver on assignment and cancellation | 27/11/2026 |
+| backend | main | 4575f6d | docs: document operator endpoints and update the ledger | 27/11/2026 |
+| Mobile-app | main | 4e4b2b3 | feat(operator): add operator screens, safety checklist, incidents, closing rules, alerts and bottom navigation | 27/11/2026 |
+| Mobile-app | main | 7ab3aa0 | feat(customers): list provider customers from the API | 11/11/2026 |
+| frontend | main | 0670897 | test(equipment): add tank map location tests | 11/11/2026 |
+| frontend | main | 7929aa0 | test(equipment): add development-only tank map preview | 12/11/2026 |
+
+La captura de la ejecución de las pruebas del Sprint 3 queda `Por completar`.
+
+#### 6.2.3.6. Execution Evidence for Sprint Review
+
+El sprint agrega las siguientes vistas:
+
+1. **Aplicación móvil, operario:** lista y detalle de entregas, lista de verificación de seguridad, registro de incidentes, cierre con volumen y receptor, alertas y cuenta.
+2. **Aplicación móvil, comprador y proveedor:** registro, recuperación de contraseña, inicio con datos del backend, reposición, perfil de empresa y clientes.
+3. **Aplicación web:** indicador 3D del tanque, monitoreo MQTT (`/mqtt-monitor`), estados del pedido en el tablero, solicitudes rechazadas, filtros de solicitudes y mapa de tanques.
+
+Capturas de las vistas de la aplicación móvil: `Por completar`.
+
+Capturas de las vistas de la aplicación web: `Por completar`.
+
+Video de demostración del Sprint 3: `Por completar`.
+
+#### 6.2.3.7. Services Documentation Evidence for Sprint Review
+
+Los web services siguen documentados con OpenAPI y springdoc en https://fulltank-backend.onrender.com/swagger-ui/index.html. El 29/11/2026 el documento desplegado (`/api-docs`) declaraba 130 operaciones sobre 106 rutas, tres más que las 127 del Sprint 2.
+
+| Operación | Método y ruta | Rol | Cuerpo | Respuestas |
+|---|---|---|---|---|
+| Otorgar acceso de operario | `POST /api/drivers/{driverId}/access` | `ROLE_PROVIDER` | `username`, `password` | `201`, `400`, `403`, `404`, `409` |
+| Listar mis entregas | `GET /api/operator/deliveries` | `ROLE_OPERATOR` | — | `200`, `403` |
+| Consultar una de mis entregas | `GET /api/operator/deliveries/{deliveryId}` | `ROLE_OPERATOR` | — | `200`, `403`, `404` |
+
+Además, el operario asignado puede ejecutar `POST /api/deliveries/{deliveryId}/start`, `arrive`, `complete` y `fail`; `cancel` es exclusivo del distribuidor. `complete` recibe `deliveredVolume` y `receiverName`, obligatorio para el operario:
+
+```json
+{ "deliveredVolume": 780.0, "receiverName": "María Quispe" }
+```
+
+El conductor recibe en `GET /api/me/notifications` los tipos `DELIVERY_ASSIGNED` y `DELIVERY_CANCELLED`. Una solicitud a `GET /api/operator/deliveries` sin token respondió `401` el 29/11/2026. La documentación detallada está en `docs/api-ledger/operator-deliveries.md` y `provider-driver-access.md` del repositorio https://github.com/16518-IoT-PrimeFuel/backend (commits `a6d12c0` y `4575f6d`).
+
+<div align="center">
+  <img src="../assets/chapter-6/sprint-3/swagger-operator.png" alt="Etiqueta Entregas del operario en Swagger UI" width="800"/>
+  <p><em>Figura 6.81: Endpoints de «Entregas del operario» en el Swagger UI desplegado.</em></p>
+</div>
+
+#### 6.2.3.8. Software Deployment Evidence for Sprint Review
+
+La infraestructura descrita en 6.1.4 no registra cambios en este sprint. El estado se verificó el 29/11/2026 por HTTP y con el historial de despliegues de GitHub.
+
+| Producto | URL | Verificación |
+|---|---|---|
+| Web Services | https://fulltank-backend.onrender.com | `GET /api/health-check` responde `200` con `{"status":"UP","database":"UP"}`; la documentación desplegada incluye los endpoints del operario |
+| Web Application | https://primefuel-frontend-three.vercel.app | `200`; último despliegue de producción en Vercel: commit `947601c` (12/11/2026), último de `main` |
+| Landing Page | https://landing-page-five-navy-33.vercel.app/ | `200`; último despliegue de producción: `79263fe` (08/11/2026), sin cambios en el sprint |
+| Mobile App | `Por completar` | El repositorio no registra *releases* ni despliegues |
+| Fog API / ESP32 | `Por completar` | Sin commits en el sprint y sin dirección pública registrada |
+
+Capturas de los paneles de Render, Vercel y la distribución de la aplicación móvil: `Por completar`.
+
+#### 6.2.3.9. Team Collaboration Insights during Sprint
+
+La tabla resume los commits de cada integrante entre el 09/11/2026 y el 28/11/2026. Se cuentan todas las ramas de cada repositorio, sin repetir un commit en dos ramas e incluyendo los de fusión.
+
+| Team Member | GitHub Username | landing-page | backend | frontend | Mobile-app | Report | Total |
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Rodriguez Parco, Joseph Pablo | eJosR-Coding | — | — | — | 18 | 2 | 20 |
+| Bonifacio Jaramillo, Samuel Jesus | samuelbonifacio015 | — | — | 2 | 1 | 9 | 12 |
+| Ponce Perales, Alberto Alejandro | aponceperales | — | 6 | — | 6 | — | 12 |
+| Lopez Goitia, Carlos Alberto | CarlosAlb101 | — | — | 7 | — | — | 7 |
+| Delgado Carrasco, Schneider Carlos Alberto | schneiderdc | — | — | 3 | — | — | 3 |
+| Castro Pariona, Jefferson Ernesto | JeffersonCastroPariona | — | — | — | — | 3 | 3 |
+| Mejia Aliaga, Katherine Maryory | KathMJ | — | — | — | — | — | 0 |
+| Guerrero Vasquez, Jhon Danny | Feli386 | — | — | — | — | — | 0 |
+
+**Interpretación.**
+
+- **Web services y operario.** Alberto Ponce desarrolló el rol operario en `backend` y en `Mobile-app` (27/11/2026); Samuel Bonifacio fusionó el pull request de la aplicación móvil.
+- **Aplicación móvil.** Joseph Rodriguez alineó la aplicación con la API (10 y 11/11/2026).
+- **Aplicación web.** Carlos Lopez y Schneider Delgado realizaron las mejoras del 11 y 12/11/2026; Samuel Bonifacio aportó el indicador 3D.
+- **Informe.** Registran commits Samuel Bonifacio (9, siete de ellos del 09/11/2026, al cierre del AV2), Jefferson Castro (3) y Joseph Rodriguez (2).
+- **Participación.** Jefferson Castro no registra commits de código en el sprint, y Katherine Mejia y Jhon Guerrero no registran commits en ningún repositorio. Su participación en coordinación debe confirmarse.
+
+Las figuras siguientes son las gráficas de *Insights > Contributors*. GitHub las calcula por semanas, solo sobre la rama principal y sin commits de fusión, por lo que sus totales y tarjetas de autor difieren de la tabla.
+
+<div align="center">
+  <img src="../assets/chapter-6/sprint-3/insights-backend.png" alt="Insights del repositorio backend" width="800"/>
+  <p><em>Figura 6.82: <code>backend</code>. La gráfica muestra los seis commits de la última semana, de aponceperales; la barra de la semana del 02/11 es anterior al sprint.</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-6/sprint-3/insights-frontend.png" alt="Insights del repositorio frontend" width="800"/>
+  <p><em>Figura 6.83: <code>frontend</code>. La actividad se concentra en la semana del 08/11/2026; GitHub no mostró tarjetas por autor para este rango.</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-6/sprint-3/insights-mobile.png" alt="Insights del repositorio Mobile-app" width="800"/>
+  <p><em>Figura 6.84: <code>Mobile-app</code>. Hay actividad en las semanas del 08/11 y del 22/11/2026; la única tarjeta mostrada es la de aponceperales.</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/chapter-6/sprint-3/insights-report.png" alt="Insights del repositorio del informe" width="800"/>
+  <p><em>Figura 6.85: Repositorio del informe. Hay actividad en las semanas del 08/11 y del 22/11/2026; la única tarjeta mostrada es la de JeffersonCastroPariona.</em></p>
+</div>
+
+#### 6.3. Validation Interviews
 
 #### 6.4. Video About-the-Product
 
-![Video About-the-Product](assets/chapter-6/sprint-2/about-product.png)
+![Video About-the-Product](../assets/chapter-6/sprint-2/about-product/about-product.png)
 
 Link: [https://youtu.be/AV7touiROWg?si=qnTZ3ZEFO2vxnV-4](https://youtu.be/AV7touiROWg?si=qnTZ3ZEFO2vxnV-4)
