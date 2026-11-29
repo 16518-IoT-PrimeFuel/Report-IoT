@@ -6,7 +6,7 @@
   <p><strong>Desarrollo de Soluciones IOT</strong></p>
   <p>NRC</p>
   <p><strong>16518</strong></p>
-  <h2>Informe de AV 2</h2>
+  <h2>Informe de TB 2</h2>
   <p>Docente</p>
   <p><strong>Sanchez Portugal, Jimmy Enrique</strong></p>
   <p>Equipo</p>
@@ -57,7 +57,7 @@
 </div>
 <div align="center">
   <p><strong>Período 202620</strong></p>
-  <p><strong>Noviembre 2026</strong></p>
+  <p><strong>Diciembre 2026</strong></p>
 </div>
 
 ## Registro de Versiones del Informe
@@ -99,6 +99,16 @@
         FullTank Team
       </td>
       <td>Actualización del informe para el Sprint Review de la semana 12: evidencia del Sprint 2, entrevistas de validación, videos About-the-Product y About-the-Team, corrección de artefactos previos y registro de las nuevas versiones desplegadas de la landing page, las aplicaciones web y las demás aplicaciones del alcance.</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>TB2</td>
+      <td>28/11/26</td>
+      <td>
+        FullTank Team
+      </td>
+      <td>Entrega final del proyecto: Final Project Final Documentation Report, Final Project Final Keynote, Final Project Final Individual Member Performance Report (by Team Leader) y archivo .zip con los archivos complementarios correspondientes, como videos, proyectos de software y documentos adicionales. Se actualizó el Registro de Versiones del Informe, el Project Report Collaboration Insights y la sección Student Outcome; se corrigieron y mejoraron los artefactos previamente presentados; se desplegaron las versiones finales de las aplicaciones del alcance; se incorporaron la versión final y las evidencias de la conclusión del ciclo de vida y del proyecto en todos los capítulos; se publicaron las versiones finales de los videos About-the-Product y About-the-Team; se agregó la sección 6.2.3. Sprint 3; y se completaron las secciones finales de Conclusiones, Bibliografía y Anexos.</td>
     </tr>
   </tbody>
 </table>
@@ -297,7 +307,7 @@
   - [5.3. Landing Page UI Design](docs/chapter5.md#53-landing-page-ui-design)
     - [5.3.1. Landing Page Wireframe](docs/chapter5.md#531-landing-page-wireframe)
     - [5.3.2. Landing Page Mock-up](docs/chapter5.md#532-landing-page-mock-up)
-  - [5.4. Applications UX/UI Design](docs/chapter5.md#54-applications-uxui-design)
+  - [5.4. Applications UX/UI Design](docs/chapter5.md#54-applications-uxui-design)w
     - [5.4.1. Applications Wireframes](docs/chapter5.md#541-applications-wireframes)
     - [5.4.2. Applications Wireflow Diagrams](docs/chapter5.md#542-applications-wireflow-diagrams)
     - [5.4.3. Applications Mock-ups](docs/chapter5.md#543-applications-mock-ups)
@@ -331,6 +341,16 @@
       - [6.2.2.7. Services Documentation Evidence for Sprint Review](docs/chapter6.md#6227-services-documentation-evidence-for-sprint-review)
       - [6.2.2.8. Software Deployment Evidence for Sprint Review](docs/chapter6.md#6228-software-deployment-evidence-for-sprint-review)
       - [6.2.2.9. Team Collaboration Insights during Sprint](docs/chapter6.md#6229-team-collaboration-insights-during-sprint)
+    - [6.2.3. Sprint 3](docs/chapter6.md#623-sprint-3)
+      - [6.2.3.1. Sprint Planning 3](docs/chapter6.md#6231-sprint-planning-3)
+      - [6.2.3.2. Aspect Leaders and Collaborators](docs/chapter6.md#6232-aspect-leaders-and-collaborators)
+      - [6.2.3.3. Sprint Backlog 3](docs/chapter6.md#6233-sprint-backlog-3)
+      - [6.2.3.4. Development Evidence for Sprint Review](docs/chapter6.md#6234-development-evidence-for-sprint-review)
+      - [6.2.3.5. Testing Suite Evidence for Sprint Review](docs/chapter6.md#6235-testing-suite-evidence-for-sprint-review)
+      - [6.2.3.6. Execution Evidence for Sprint Review](docs/chapter6.md#6236-execution-evidence-for-sprint-review)
+      - [6.2.3.7. Services Documentation Evidence for Sprint Review](docs/chapter6.md#6237-services-documentation-evidence-for-sprint-review)
+      - [6.2.3.8. Software Deployment Evidence for Sprint Review](docs/chapter6.md#6238-software-deployment-evidence-for-sprint-review)
+      - [6.2.3.9. Team Collaboration Insights during Sprint](docs/chapter6.md#6239-team-collaboration-insights-during-sprint)
   - [6.3. Validation Interviews](docs/chapter6.md#63-validation-interviews)
     - 6.3.1. Diseño de Entrevistas.
     - 6.3.2. Registro de Entrevistas.
@@ -344,6 +364,8 @@
 
 ## Student Outcome
 
+El curso contribuye al cumplimiento del Student Outcome ABET: ABET – EAC - Student Outcome 5. Criterio: La capacidad de funcionar efectivamente en un equipo cuyos miembros juntos proporcionan liderazgo, crean un entorno de colaboración e inclusivo, establecen objetivos, planifican tareas y cumplen objetivos. En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 5.
+
 <table border="1">
   <thead>
     <tr>
@@ -354,131 +376,129 @@
   </thead>
   <tbody>
     <tr>
-      <td width="25%"><b>Comunica oralmente con efectividad a rangos de audiencia</b></td>
+      <td width="25%"><b>Trabaja en equipo para proporcionar liderazgo en forma conjunta</b></td>
       <td>
-        <b>AV1</b><br>
         <b>Bonifacio Jaramillo Samuel Jesus</b><br>
-        Participó en las reuniones de coordinación del equipo y comunicó propuestas para el avance del proyecto mediante nuestro canal de Discord.<br>
-        <b>Castro Pariona Jefferson Ernesto</b><br>
-        Participó en las entrevistas con los usuarios y en las reuniones de coordinación, comunicando hallazgos e ideas para los entregables del proyecto.<br>
-        <b>Mejia Aliaga Katherine Maryory</b><br>
-        Participó en las reuniones del equipo y comunicó propuestas para organizar el desarrollo de los entregables y mejorar la solución.<br>
-        <b>Ponce Perales Alberto Alejandro</b><br>
-        Participó en las sesiones de brainstorming y comunicó ideas para definir y mejorar las funcionalidades del proyecto.<br>
-        <b>Delgado Carrasco Schneider Carlos Alberto</b><br>
-        Participó en las reuniones de coordinación y comunicó aportes para el desarrollo de la solución y la organización del trabajo.<br>
-        <b>Lopez Goitia Carlos Alberto</b><br>
-        Participó en las reuniones de coordinación del equipo, exponiendo el estado de avance del informe y comunicando aportes para la organización de los entregables.<br>
-        <b>Guerrero Vasquez Jhon Danny</b><br>
-        Nuevo integrante que se incorporó al equipo.<br>
+        <i>AV1:</i> Propuso al equipo acciones para el avance del proyecto en las reuniones de coordinación y en el canal de Discord, aportando a la conducción conjunta del trabajo.<br>
+        <i>TB1:</i> Coordinó el avance del Sprint 1 en las reuniones y por Discord, y lideró las decisiones de backend, frontend y despliegue en Render, Aiven y Vercel, explicándolas al equipo.<br>
+        <i>AV2:</i> Coordinó el Sprint Review 2 en las reuniones y por Discord, y condujo las decisiones sobre las nuevas versiones desplegadas, explicando el avance al equipo.<br>
+        <i>TB2:</i> Integró el trabajo de otros integrantes al fusionar los pull requests de la aplicación móvil (#1), del mapa de tanques (#3) y del informe (#7).<br>
         <br>
-        <b>TB1</b><br>
-        <b>Bonifacio Jaramillo Samuel Jesus</b><br>
-        Coordinó el avance del Sprint 1 en las reuniones y por Discord, y explicó al equipo las decisiones de backend, frontend y despliegue en Render, Aiven y Vercel.<br>
         <b>Castro Pariona Jefferson Ernesto</b><br>
-        Participó en el Sprint Planning y comunicó los cambios de la landing page para el Distribuidor Logístico de Combustible.<br>
-        <b>Mejia Aliaga Katherine Maryory</b><br>
-        Participó en el Sprint Planning y en las reuniones de coordinación, aportando criterios para el diseño UI/UX y la coherencia del informe.<br>
-        <b>Ponce Perales Alberto Alejandro</b><br>
-        Preparó y expuso el Sprint Planning 1, y comunicó al equipo las decisiones de alcance, UI/UX y estructura de los capítulos V y VI.<br>
-        <b>Delgado Carrasco Schneider Carlos Alberto</b><br>
-        Participó en las reuniones de coordinación y presentó el avance de wireframes y mock-ups de landing, web y móvil.<br>
-        <b>Lopez Goitia Carlos Alberto</b><br>
-        Participó en las reuniones de coordinación, exponiendo el avance de wireflows, mock-ups y evidencias del capítulo VI.<br>
-        <b>Rodriguez Parco Joseph Pablo</b><br>
-        Participó en el Sprint Planning y coordinó con el equipo las decisiones de los web services (ingesta IoT, solicitudes y ciclo de entrega).<br>
-        <b>Guerrero Vasquez Jhon Danny</b><br>
-        Se incorporó al equipo durante este entregable y se alineó su participación en las reuniones de coordinación.<br>
+        <i>AV1:</i> Compartió con el equipo los hallazgos e ideas obtenidos en las entrevistas con usuarios y en las reuniones de coordinación, orientando las decisiones sobre los entregables.<br>
+        <i>TB1:</i> Participó en el Sprint Planning y propuso al equipo los cambios de la landing page para el Distribuidor Logístico de Combustible.<br>
+        <i>AV2:</i> Participó en el Sprint Planning 2 y planteó al equipo los cambios de la nueva versión de la landing page.<br>
+        <i>TB2:</i> Participó en las reuniones de coordinación y comunicó los avances finales de la landing page y de los entregables, ayudando a explicar el estado final de la solución a partir de las evidencias.<br>
         <br>
-        <b>AV2</b><br>
-        <b>Bonifacio Jaramillo Samuel Jesus</b><br>
-        Coordinó el Sprint Review 2 en las reuniones y por Discord, y explicó al equipo el avance del Sprint 2 y las decisiones de despliegue de la nueva landing page, las aplicaciones web y las demás aplicaciones del alcance.<br>
-        <b>Castro Pariona Jefferson Ernesto</b><br>
-        Participó en el Sprint Planning 2 y comunicó los cambios de la nueva versión de la landing page para el Distribuidor Logístico de Combustible.<br>
         <b>Mejia Aliaga Katherine Maryory</b><br>
-        Participó en el diseño de las entrevistas de validación y comunicó al equipo los hallazgos y las evaluaciones según heurísticas.<br>
+        <i>AV1:</i> Propuso en las reuniones formas de organizar el desarrollo de los entregables y de mejorar la solución.<br>
+        <i>TB1:</i> Participó en el Sprint Planning y en las reuniones de coordinación, aportando criterios para el diseño UI/UX.<br>
+        <i>AV2:</i> Participó en el diseño de las entrevistas de validación y comunicó sus aportes al equipo.<br>
+        <i>TB2:</i> Participación en las reuniones de coordinación del Sprint 3: <code>Por completar</code>.<br>
+        <br>
         <b>Ponce Perales Alberto Alejandro</b><br>
-        Preparó y expuso el Sprint Planning 2, y comunicó al equipo el alcance, el backlog y la estructura de las secciones del Sprint 2 y de las entrevistas de validación.<br>
+        <i>AV1:</i> Propuso ideas en las sesiones de <i>brainstorming</i> para definir y mejorar las funcionalidades del proyecto.<br>
+        <i>TB1:</i> Preparó y expuso el Sprint Planning 1, y guio las decisiones de alcance, UI/UX y estructura de los capítulos V y VI.<br>
+        <i>AV2:</i> Preparó y expuso el Sprint Planning 2, y organizó con el equipo el alcance, el backlog y la estructura de las secciones del Sprint 2.<br>
+        <i>TB2:</i> Lideró el rol operario del Sprint 3, de los web services a la aplicación móvil.<br>
+        <br>
         <b>Delgado Carrasco Schneider Carlos Alberto</b><br>
-        Participó en las reuniones de revisión y presentó las evidencias de desarrollo, pruebas y ejecución del Sprint 2.<br>
+        <i>AV1:</i> Aportó en las reuniones de coordinación propuestas para el desarrollo de la solución y la organización del trabajo.<br>
+        <i>TB1:</i> Presentó en las reuniones de coordinación el avance de wireframes y mock-ups de landing, web y móvil.<br>
+        <i>AV2:</i> Presentó en las reuniones de revisión las evidencias de desarrollo, pruebas y ejecución del Sprint 2.<br>
+        <i>TB2:</i> Colaboró en la mejora de la aplicación web desde la rama <code>fix/tank-map-locations</code>, integrada mediante el pull request #3.<br>
+        <br>
         <b>Lopez Goitia Carlos Alberto</b><br>
-        Participó en las reuniones de coordinación, exponiendo la documentación de servicios, el despliegue y los guiones de los videos About-the-Product y About-the-Team.<br>
+        <i>AV1:</i> Expuso en las reuniones el estado de avance del informe y propuso cómo organizar los entregables.<br>
+        <i>TB1:</i> Expuso en las reuniones de coordinación el avance de wireflows, mock-ups y evidencias del capítulo VI.<br>
+        <i>AV2:</i> Expuso en las reuniones de coordinación la documentación de servicios, el despliegue y los guiones de los videos.<br>
+        <i>TB2:</i> Lideró las mejoras de la aplicación web del Sprint 3.<br>
+        <br>
         <b>Rodriguez Parco Joseph Pablo</b><br>
-        Participó en el Sprint Planning 2 y coordinó con el equipo las decisiones de los web services, su documentación y su nueva versión desplegada.<br>
+        <i>AV1:</i> Aportó al diseño conjunto de la solución con la documentación del <i>bounded context</i> IAM, integrada en <code>develop</code> con el trabajo del equipo.<br>
+        <i>TB1:</i> Participó en el Sprint Planning y coordinó con el equipo las decisiones de los web services (ingesta IoT, solicitudes y ciclo de entrega).<br>
+        <i>AV2:</i> Participó en el Sprint Planning 2 y coordinó con el equipo las decisiones de los web services y su nueva versión desplegada.<br>
+        <i>TB2:</i> Lideró la alineación de la aplicación móvil con la API y la integró en <code>main</code>.<br>
+        <br>
         <b>Guerrero Vasquez Jhon Danny</b><br>
-        Participó en las reuniones de coordinación y presentó la validación de la nueva versión del frontend, de la landing page y de las demás aplicaciones del alcance.<br>
+        <i>AV1:</i> Se incorporó al equipo como nuevo integrante.<br>
+        <i>TB1:</i> Se integró a las reuniones de coordinación y se acordó su participación en el equipo.<br>
+        <i>AV2:</i> Presentó en las reuniones de coordinación la validación de la nueva versión del frontend, de la landing page y de las demás aplicaciones.<br>
+        <i>TB2:</i> Participación en las reuniones de coordinación del Sprint 3: <code>Por completar</code>.<br>
+        <br>
       </td>
       <td>
         <b>AV1</b><br>
-        La participación en reuniones, entrevistas y sesiones de brainstorming permitió al equipo fortalecer su capacidad para comunicar ideas, hallazgos y propuestas de manera clara, coordinar acuerdos y colaborar en la definición de la solución.<br>
+        Las reuniones, entrevistas y sesiones de <i>brainstorming</i> permitieron que las propuestas surgieran de distintos integrantes y que las decisiones sobre la solución se tomaran en conjunto.<br>
         <b>TB1</b><br>
-        El Sprint Planning y las reuniones de seguimiento sirvieron para acordar alcance, diseño e implementación, y dejar esas decisiones entendidas por todo el equipo.<br>
+        En el Sprint 1 el liderazgo se repartió por frentes (planificación, implementación, diseño y landing), y cada responsable expuso sus decisiones al equipo.<br>
         <b>AV2</b><br>
-        El Sprint Planning 2, el Sprint Review y las entrevistas de validación sirvieron para explicar el avance del producto, los despliegues y los hallazgos de usabilidad de forma entendida por todo el equipo.
+        En el Sprint 2 los responsables de cada frente presentaron su avance en la planificación y las revisiones, lo que mantuvo una conducción compartida.<br>
+        <b>TB2</b><br>
+        En el Sprint 3 hubo responsables distintos para el rol operario, la aplicación móvil, la aplicación web y el informe, con integración mediante pull requests. La participación fue desigual y es una oportunidad de mejora.<br>
       </td>
     </tr>
     <tr>
-      <td width="25%"><b>Comunica por escrito con efectividad a diferentes rangos de audiencia</b></td>
+      <td width="25%"><b>Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos</b></td>
       <td>
-        <b>AV1</b><br>
         <b>Bonifacio Jaramillo Samuel Jesus</b><br>
-        Redactó y revisó contenido técnico del informe, procurando que las ideas y propuestas del proyecto fueran claras para el lector.<br>
-        <b>Castro Pariona Jefferson Ernesto</b><br>
-        Apoyó en la redacción y documentación del proyecto, especialmente en la organización de entrevistas, análisis y entregables.<br>
-        <b>Mejia Aliaga Katherine Maryory</b><br>
-        Contribuyó en la redacción y revisión de los contenidos del informe para mantener claridad y coherencia entre sus secciones.<br>
-        <b>Ponce Perales Alberto Alejandro</b><br>
-        Contribuyó en la redacción y revisión de contenidos, aportando ideas para mejorar la explicación de la solución.<br>
-        <b>Delgado Carrasco Schneider Carlos Alberto</b><br>
-        Apoyó en la elaboración y revisión del informe, verificando que la información técnica y las propuestas estuvieran documentadas.<br>
-        <b>Lopez Goitia Carlos Alberto</b><br>
-        Redactó documentación técnica del proyecto, incluyendo la conversión del README a PDF y los scripts de video del entregable, procurando que la información fuera clara y comprensible para el lector.<br>
-        <b>Guerrero Vasquez Jhon Danny</b><br>
-        Nuevo integrante del equipo, colaborativo respecto a la documentación y también contribuyo al analisis del frontend.<br>
+        <i>AV1:</i> Colaboró en la redacción y revisión del contenido técnico del informe para que las propuestas del equipo quedaran claras y la entrega se cumpliera.<br>
+        <i>TB1:</i> Cumplió las tareas del capítulo VI (configuración, implementación y evidencias de despliegue) y corrigió figuras del informe.<br>
+        <i>AV2:</i> Cumplió la meta de documentar la evidencia del Sprint 2 en el capítulo VI: desarrollo, pruebas, ejecución y despliegue.<br>
+        <i>TB2:</i> Aportó el indicador 3D del tanque en la aplicación web y el enlace del video About-the-Product en el informe.<br>
         <br>
-        <b>TB1</b><br>
-        <b>Bonifacio Jaramillo Samuel Jesus</b><br>
-        Redactó y revisó contenido técnico del capítulo VI (configuración, implementación y evidencias de despliegue) y corrigió figuras del informe.<br>
         <b>Castro Pariona Jefferson Ernesto</b><br>
-        Documentó el enfoque de la landing hacia el Distribuidor Logístico de Combustible y colaboró en la redacción del informe.<br>
-        <b>Mejia Aliaga Katherine Maryory</b><br>
-        Contribuyó en la revisión de los capítulos V y VI para mantener coherencia entre el diseño, el informe y el alcance del sprint.<br>
-        <b>Ponce Perales Alberto Alejandro</b><br>
-        Redactó los capítulos V y VI y actualizó los capítulos I y II: quitó telemática y control de válvulas, y simplificó el seguimiento de entregas.<br>
-        <b>Delgado Carrasco Schneider Carlos Alberto</b><br>
-        Documentó en el capítulo V los wireframes y mock-ups de landing, web y móvil, y agregó evidencias de pruebas, Swagger e insights de contribución.<br>
-        <b>Lopez Goitia Carlos Alberto</b><br>
-        Incorporó al capítulo V los wireflows y mock-ups, y al capítulo VI las capturas de pruebas y ejecución.<br>
-        <b>Rodriguez Parco Joseph Pablo</b><br>
-        Colaboró en la redacción del informe, documentando el trabajo de los web services del Sprint 1.<br>
-        <b>Guerrero Vasquez Jhon Danny</b><br>
-        Actualizó su perfil de integrante en el capítulo I, contribuyo con el frontend y la validación del landing para que todo funcione correctamente. Además que ayudo en la creación del canvas.<br>
+        <i>AV1:</i> Apoyó en la organización de las entrevistas, el análisis y los entregables del proyecto.<br>
+        <i>TB1:</i> Documentó el enfoque de la landing hacia el Distribuidor Logístico de Combustible y colaboró en la redacción del informe.<br>
+        <i>AV2:</i> Documentó la nueva versión de la landing page y colaboró en la redacción de las secciones de despliegue y de entrevistas de validación.<br>
+        <i>TB2:</i> Actualizó el Registro de Versiones del Informe y la sección Student Outcome, y revisó la coherencia entre los artefactos, el producto y los objetivos del entregable.<br>
         <br>
-        <b>AV2</b><br>
-        <b>Bonifacio Jaramillo Samuel Jesus</b><br>
-        Redactó y revisó la evidencia del Sprint 2 en el capítulo VI, incluyendo desarrollo, pruebas, ejecución y despliegue de las nuevas versiones.<br>
-        <b>Castro Pariona Jefferson Ernesto</b><br>
-        Documentó la nueva versión de la landing page y colaboró en la redacción de las secciones de despliegue y de entrevistas de validación.<br>
         <b>Mejia Aliaga Katherine Maryory</b><br>
-        Redactó el diseño, el registro y la evaluación según heurísticas de las entrevistas de validación, y revisó la coherencia del informe actualizado.<br>
+        <i>AV1:</i> Contribuyó en la redacción y revisión del informe para mantener claridad y coherencia entre sus secciones.<br>
+        <i>TB1:</i> Revisó los capítulos V y VI para mantener la coherencia entre el diseño, el informe y el alcance del sprint.<br>
+        <i>AV2:</i> Revisó la coherencia del informe actualizado.<br>
+        <i>TB2:</i> Revisó la coherencia del informe actualizado.<br>
+        <br>
         <b>Ponce Perales Alberto Alejandro</b><br>
-        Redactó el Sprint Planning 2, el backlog y los apartados de líderes y colaboradores, y actualizó el registro de versiones y las conclusiones del informe.<br>
+        <i>AV1:</i> Contribuyó en la redacción y revisión de contenidos para mejorar la explicación de la solución.<br>
+        <i>TB1:</i> Redactó los capítulos V y VI y actualizó los capítulos I y II: quitó telemática y control de válvulas, y simplificó el seguimiento de entregas.<br>
+        <i>AV2:</i> Redactó el Sprint Planning 2, el backlog y la sección de líderes y colaboradores, y actualizó el Registro de Versiones y las conclusiones del informe.<br>
+        <i>TB2:</i> Completó el rol operario, las entregas del conductor, las notificaciones y las pantallas móviles, con pruebas y documentación de la API.<br>
+        <br>
         <b>Delgado Carrasco Schneider Carlos Alberto</b><br>
-        Incorporó al capítulo VI las evidencias de desarrollo, pruebas y ejecución del Sprint 2, y revisó la corrección de los artefactos previos.<br>
+        <i>AV1:</i> Apoyó en la elaboración y revisión del informe, verificando que la información técnica y las propuestas estuvieran documentadas.<br>
+        <i>TB1:</i> Documentó en el capítulo V los wireframes y mock-ups, y agregó evidencias de pruebas, Swagger e insights de contribución.<br>
+        <i>AV2:</i> Incorporó esas evidencias al capítulo VI y revisó la corrección de los artefactos previos.<br>
+        <i>TB2:</i> Agregó el indicador de solicitudes rechazadas al tablero, pruebas de ubicación de tanques y una vista previa del mapa.<br>
+        <br>
         <b>Lopez Goitia Carlos Alberto</b><br>
-        Documentó la evidencia de servicios y de despliegue del Sprint 2, y redactó los scripts de los videos About-the-Product y About-the-Team.<br>
+        <i>AV1:</i> Cumplió tareas de documentación técnica: la conversión del README a PDF y los guiones de video del entregable.<br>
+        <i>TB1:</i> Incorporó al capítulo V los wireflows y mock-ups, y al capítulo VI las capturas de pruebas y ejecución.<br>
+        <i>AV2:</i> Documentó la evidencia de servicios y de despliegue del Sprint 2, y redactó los guiones de los videos About-the-Product y About-the-Team.<br>
+        <i>TB2:</i> Completó el monitoreo MQTT, los estados del pedido en el tablero, los filtros de solicitudes, el control de propiedad de las órdenes y la corrección del mapa.<br>
+        <br>
         <b>Rodriguez Parco Joseph Pablo</b><br>
-        Documentó los web services del Sprint 2, su documentación en Swagger y la evidencia de la nueva versión desplegada.<br>
+        <i>AV1:</i> Cumplió la documentación de IAM en el capítulo IV y agregó sus datos en la carátula y en la tabla de integrantes.<br>
+        <i>TB1:</i> Colaboró en la redacción del informe, documentando el trabajo de los web services del Sprint 1.<br>
+        <i>AV2:</i> Documentó los web services del Sprint 2, su documentación en Swagger y la evidencia de la versión desplegada.<br>
+        <i>TB2:</i> Planificó las tareas móviles y registró su verificación, completó los flujos de acceso, reposición, perfil, inicio y clientes, y documentó la evidencia móvil en el informe.<br>
+        <br>
         <b>Guerrero Vasquez Jhon Danny</b><br>
-        Documentó la validación de la nueva versión del frontend, de la landing page y de las demás aplicaciones del alcance, y colaboró en la actualización de los Student Outcome.<br>
+        <i>AV1:</i> Colaboró en la documentación y en el análisis del frontend.<br>
+        <i>TB1:</i> Actualizó su perfil en el capítulo I, contribuyó con el frontend y la validación de la landing, y ayudó en la creación del canvas.<br>
+        <i>AV2:</i> Documentó esa validación y colaboró en la actualización de los Student Outcome.<br>
+        <i>TB2:</i> Realización de dispositivo IoT & Configuración de sensores.
+        <br>
       </td>
       <td>
         <b>AV1</b><br>
-        La elaboración y revisión colaborativa del informe permitió al equipo fortalecer su capacidad para prevenir, estructurar, redactar y presentar información técnica de forma clara, ordenada, coherente y comprensible para diferentes rangos de audiencia.<br>
+        El equipo incorporó a un nuevo integrante, organizó los entregables y elaboró y revisó el informe de forma colaborativa.<br>
         <b>TB1</b><br>
-        Los capítulos V y VI, con los ajustes de I y II, dejaron por escrito el diseño, las pruebas y el despliegue para un lector que no vio el código.<br>
+        El Sprint Planning fijó la meta y las tareas del Sprint 1; el equipo entregó el diseño, la primera versión desplegada y su evidencia, y registró las tareas que quedaron pendientes.<br>
         <b>AV2</b><br>
-        El Sprint 2, las entrevistas de validación y los videos dejaron por escrito el avance del producto, las pruebas, el despliegue y la evaluación con usuarios para un lector que no participó en el sprint.
+        El equipo actualizó el producto y el informe del Sprint 2. No quedaron registradas actas ni estimaciones, y las entrevistas de validación siguen pendientes.<br>
+        <b>TB2</b><br>
+        En el Sprint 3 se completaron en <code>main</code> el rol operario, la alineación móvil y las mejoras web, y se actualizó el informe. Falta registrar la planificación y asegurar tareas verificables para todos.<br>
       </td>
     </tr>
   </tbody>
@@ -2134,7 +2154,7 @@ El actor principal es el **Distribuidor Logístico de Combustible**, representad
 * **I3 — Utilizar correctamente la flota:** el planificador obtiene una recomendación de conductor y cisterna considerando capacidad, disponibilidad, habilitación, compatibilidad y ruta.
 * **I4 — Entregar con seguridad y evidencia:** el operador supervisa la telemetría, controla las válvulas y conserva la cadena de eventos hasta la recepción.
 
-Los entregables se agrupan en las épicas del apartado 3.1: **EP02 Activación IoT y Solicitudes Automáticas**, **EP03 Aceptación y Gestión del Pedido del Distribuidor**, **EP08 Asignación de Recursos y Despacho** y **EP16 Telemetría, Seguridad y Trazabilidad**. Las épicas transversales de IAM, Notification, Reporting, Inventory y Catalog habilitan estos entregables. Cada historia de usuario se vincula con una de estas necesidades y no se crea como una función aislada; por ejemplo, US-50 resuelve I1, US-10/US-11/US-42 resuelven I2, US-22/US-44/US-45/US-49 resuelven I3 y US-51 a US-55 resuelven I4.
+Los entregables se agrupan en las épicas de la sección 3.1: **EP02 Activación IoT y Solicitudes Automáticas**, **EP03 Aceptación y Gestión del Pedido del Distribuidor**, **EP08 Asignación de Recursos y Despacho** y **EP16 Telemetría, Seguridad y Trazabilidad**. Las épicas transversales de IAM, Notification, Reporting, Inventory y Catalog habilitan estos entregables. Cada historia de usuario se vincula con una de estas necesidades y no se crea como una función aislada; por ejemplo, US-50 resuelve I1, US-10/US-11/US-42 resuelven I2, US-22/US-44/US-45/US-49 resuelven I3 y US-51 a US-55 resuelven I4.
 
 
  <img src="assets/chapter-3/impactMapping.png" alt="ImpactMapping de los userPersona"/>
@@ -3986,7 +4006,7 @@ La API responde 202 cuando la lectura se aceptó, cuando es un duplicado y cuand
 
 # Capítulo VI: Product Implementation, Validation & Deployment
 
-Este capítulo describe cómo se construyó, probó y desplegó FullTank durante el Sprint 1. El alcance del sprint es la **landing page**, la **aplicación web** y los **web services** (backend). La aplicación móvil no forma parte de este sprint. Los datos de este capítulo salen de los repositorios de la organización [16518-IoT-PrimeFuel](https://github.com/16518-IoT-PrimeFuel) en GitHub.
+Este capítulo describe cómo se construyó, probó y desplegó FullTank durante los Sprints 1 a 3. El Sprint 1 abarca la **landing page**, la **aplicación web** y los **web services** (backend); el Sprint 2 los amplía e incorpora la **Fog API** para la telemetría del tanque; y el Sprint 3 suma el rol operario y las mejoras de la **aplicación móvil** y la aplicación web. Los datos de este capítulo salen de los repositorios de la organización [16518-IoT-PrimeFuel](https://github.com/16518-IoT-PrimeFuel) en GitHub.
 
 ## 6.1. Software Configuration Management
 
@@ -5228,7 +5248,7 @@ Los conteos de `backend` y `landing-page` coinciden con los de la rama `main`. L
 - **Informe.** `Report-IoT` suma 40 commits distintos de seis usuarios.
 - **Sin asociación.** El usuario `Feli386` tiene 7 commits en `Report-IoT`, pero el informe no lo asocia a ningún integrante; falta confirmar quién es.
 
-**Colaboración en el informe.** El informe se elabora en el repositorio [Report-IoT](https://github.com/16518-IoT-PrimeFuel/Report-IoT) con GitFlow: `main` es la rama estable, `develop` integra el trabajo y cada integrante tiene una rama propia (`alberto`, `jeff`, `jefferson`, `joseph`, `katherine`, `Carlos`, `Schneider`), además de `fix/tb1` para las correcciones del TB1. Entre el 05/10/2026 y el 09/11/2026 el repositorio registra 40 commits distintos en todas sus ramas: Samuel Bonifacio 18, Katherine Mejia 7, `Feli386` 7, Schneider Delgado 3, Alberto Ponce 3 y Carlos Lopez 2. Los commits del 05/10 al 09/10 cierran el TB1; los de `develop` del 09/11/2026 incorporan la evidencia del Sprint 2, este apartado y el registro de versiones. Lo descrito coincide con la fila AV2 del Registro de Versiones del Informe.
+**Colaboración en el informe.** El informe se elabora en el repositorio [Report-IoT](https://github.com/16518-IoT-PrimeFuel/Report-IoT) con GitFlow: `main` es la rama estable, `develop` integra el trabajo y cada integrante tiene una rama propia (`alberto`, `jeff`, `jefferson`, `joseph`, `katherine`, `Carlos`, `Schneider`), además de `fix/tb1` para las correcciones del TB1. Entre el 05/10/2026 y el 09/11/2026 el repositorio registra 40 commits distintos en todas sus ramas: Samuel Bonifacio 18, Katherine Mejia 7, `Feli386` 7, Schneider Delgado 3, Alberto Ponce 3 y Carlos Lopez 2. Los commits del 05/10 al 09/10 cierran el TB1; los de `develop` del 09/11/2026 incorporan la evidencia del Sprint 2, esta sección y el registro de versiones. Lo descrito coincide con la fila AV2 del Registro de Versiones del Informe.
 
 A la fecha de la captura, `develop` está adelantada 4 commits respecto de `main`, y la rama `katherine` tiene un *pull request* abierto (#4), por lo que el AV2 aún no se fusionó en `main`. La gráfica *Contributors* de GitHub solo cubre `main`, por lo que no refleja ese trabajo; el conteo por integrante sale del historial de todas las ramas. En `Report-IoT` no hay commits de Jefferson Castro ni de Joseph Rodriguez; la rúbrica pide que todos participen en el informe, y el equipo debe corregirlo en la siguiente entrega.
 
@@ -5263,13 +5283,315 @@ Las figuras siguientes son las gráficas de *Insights > Contributors* de cada re
 Los totales de GitHub no coinciden con los de la tabla porque la gráfica excluye los commits de fusión y se calcula por semanas naturales (de domingo a sábado) con el rango del 04/10/2026 al 08/11/2026 que GitHub aplicó a la consulta; la tabla cuenta todos los commits del historial entre el 05/10/2026 y el 09/11/2026. En `frontend`, la gráfica muestra 14 commits frente a los 25 de la tabla; no se verificó la causa de esa diferencia. La gráfica de `Report-IoT` no incluye los commits de `develop`, `fix/tb1` ni de las ramas personales.
 
 
-#### 6.3. Validation Interviews
+### 6.2.3. Sprint 3
 
-Pendiente: no hay diseño, registros ni evaluaciones heurísticas de entrevistas de validación en el repositorio.
+El Sprint 3 cubre el período del 09/11/2026 al 28/11/2026. Esta sección se elaboró a partir del historial de GitHub y de la documentación versionada en los repositorios. Los datos de planificación que no constan en ellos figuran como `Por completar`.
+
+#### 6.2.3.1. Sprint Planning 3
+
+| Campo | Valor |
+|---|---|
+| Sprint # | Sprint 3 |
+| **Sprint Planning Background** | |
+| Date | `Por completar` (período del Sprint: 09/11/2026 – 28/11/2026) |
+| Time | `Por completar` |
+| Location | `Por completar` |
+| Prepared By | `Por completar` |
+| Attendees (to planning meeting) | `Por completar` |
+| Sprint 2 Review Summary | Según la sección 6.2.2, el Sprint 2 (05/10/2026 – 08/11/2026) entregó cambios en los web services, la aplicación web, la landing page y la Fog API. Quedaron pendientes una dirección pública para la Fog API, la integración de la aplicación móvil en `main` y su despliegue, y la participación de todos los integrantes en la implementación. |
+| Sprint 2 Retrospective Summary | `Por completar` |
+| **Sprint Goal & User Stories** | |
+| Sprint 3 Goal | *Our focus is on* dar al conductor operario su propio flujo de entregas en la aplicación móvil, alinear la aplicación móvil con la API y reforzar el monitoreo y el control de pedidos en la aplicación web. *We believe it delivers* una entrega registrada desde el campo, con receptor y alertas, y una operación con mayor visibilidad para el distribuidor logístico de combustible y sus compradores. *This will be confirmed when* un distribuidor otorga acceso a un conductor, este completa una entrega asignada desde la aplicación móvil y el cambio de estado queda registrado en la plataforma. |
+| Sprint 3 Velocity | `Por completar` |
+| Sum of Story Points | `Por completar` |
+
+#### 6.2.3.2. Aspect Leaders and Collaborators
+
+Los aspectos del Sprint 3 son el rol operario (web services y móvil), la alineación de la aplicación móvil con la API, la aplicación web y el informe. La matriz indica quién lideró (L) y quién colaboró (C); se elaboró a partir de los autores de los commits y de las fusiones del período, y debe confirmarse con el equipo.
+
+| Team Member (Last Name, First Name) | GitHub Username | Rol operario (web services y móvil) | Aplicación móvil y API | Web Application | Informe |
+|---|---|:---:|:---:|:---:|:---:|
+| Bonifacio Jaramillo, Samuel Jesus | samuelbonifacio015 | C | — | C | C |
+| Castro Pariona, Jefferson Ernesto | JeffersonCastroPariona | — | — | — | L |
+| Mejia Aliaga, Katherine Maryory | KathMJ | — | — | — | `Por completar` |
+| Ponce Perales, Alberto Alejandro | aponceperales | L | — | — | `Por completar` |
+| Delgado Carrasco, Schneider Carlos Alberto | schneiderdc | — | — | C | — |
+| Lopez Goitia, Carlos Alberto | CarlosAlb101 | — | — | L | — |
+| Rodriguez Parco, Joseph Pablo | eJosR-Coding | — | L | — | C |
+| Guerrero Vasquez, Jhon Danny | `Por completar` | — | — | — | `Por completar` |
+
+#### 6.2.3.3. Sprint Backlog 3
+
+El objetivo del sprint es completar el flujo del conductor operario y mejorar las aplicaciones web y móvil. Las tareas se derivan de los commits integrados en `main`, por lo que figuran como Done. La relación con las historias de usuario del Product Backlog (sección 3.3) se asignó según la funcionalidad de cada commit; las tareas sin historia figuran con «—». Las estimaciones no constan en los repositorios. La captura y el enlace del tablero del Sprint 3 quedan `Por completar`.
+
+| Story Id | Story Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|:---:|---|---|
+| US-45 | Gestionar conductores | S3-T01 | Rol y cuenta de operario | Web services: rol `ROLE_OPERATOR` y endpoint para que el distribuidor otorgue acceso a un conductor (`77f4416`, `1ecc1e7`). | `Por completar` | Alberto Ponce | Done |
+| US-12 / US-13 | Marcar pedido como despachado / Cerrar pedido | S3-T02 | Entregas del operario | Web services: consulta de entregas propias, transiciones de la entrega y nombre del receptor (`a0bf728`). | `Por completar` | Alberto Ponce | Done |
+| US-54 | Recibir alertas de operación | S3-T03 | Notificaciones al conductor | Web services: aviso al conductor ante la asignación y la cancelación de una entrega (`46fec76`). | `Por completar` | Alberto Ponce | Done |
+| — | Documentación de la API | S3-T04 | Ledger REST y OpenAPI | Resincronizar el ledger REST y documentar los endpoints del operario (`a6d12c0`, `4575f6d`). | `Por completar` | Alberto Ponce | Done |
+| US-15 | Iniciar sesión | S3-T05 | Ruteo por rol operario | Móvil: dirigir `ROLE_OPERATOR` a su área con protección de rutas (`e3cc831`). | `Por completar` | Alberto Ponce | Done |
+| US-12 / US-13 | Marcar pedido como despachado / Cerrar pedido | S3-T06 | Pantallas del operario | Móvil: modelo y adaptadores de la API, lista y detalle de entregas, lista de verificación de seguridad, incidentes y reglas de cierre (`787f9a5`, `6410316`, `5b44d84`, `4e4b2b3`). | `Por completar` | Alberto Ponce | Done |
+| US-54 | Recibir alertas de operación | S3-T07 | Alertas del operario | Móvil: consulta periódica de notificaciones, pantalla de alertas y barra de navegación (`5b44d84`, `4e4b2b3`, `bbd5185`). | `Por completar` | Alberto Ponce | Done |
+| — | Identidad visual | S3-T08 | Tema y tipografía | Móvil: alinear colores y tipografía corporativos (`c780b29`). | `Por completar` | Joseph Rodriguez | Done |
+| US-15 / US-16 / US-40 / US-41 | Acceso y registro | S3-T09 | Autenticación con la API | Móvil: flujos autenticados, registro, recuperación de contraseña y rutas según el rol (`199d87e`, `37076c3`, `f8f08f6`, `7635381`, `1522257`). | `Por completar` | Joseph Rodriguez | Done |
+| US-05 | Registrar pedido de contingencia | S3-T10 | Reposición y pedidos | Móvil: enviar la reposición por la API y retirar las acciones que el backend no respalda (`29b5df1`, `a28fde5`). | `Por completar` | Joseph Rodriguez | Done |
+| US-24 | Editar datos de perfil | S3-T11 | Perfil de empresa | Móvil: cargar y guardar el perfil de empresa y conectar las acciones de seguridad (`a7407c2`). | `Por completar` | Joseph Rodriguez | Done |
+| US-31 / US-47 | Ver listado de empresas / Ver Dashboard principal del proveedor | S3-T12 | Inicio y clientes | Móvil: cifras del inicio y lista de clientes del distribuidor desde la API (`b8d7d76`, `7ab3aa0`). | `Por completar` | Joseph Rodriguez | Done |
+| — | Seguimiento del trabajo móvil | S3-T13 | Evidencia de verificación | Móvil: registrar el avance y la verificación de las tareas (`72af247`, `1e72c2d`, `988fe14`, `944a04b`). | `Por completar` | Joseph Rodriguez | Done |
+| US-51 | Asociar tanque y dispositivo IoT | S3-T14 | Indicador 3D del tanque | Web: componente WebGL que muestra el nivel del tanque (`0457aaa`). | `Por completar` | Samuel Bonifacio | Done |
+| — | Monitoreo de telemetría | S3-T15 | Tablero MQTT en tiempo real | Web: vista `/mqtt-monitor` con historial por *topic*, validación de lecturas y exportación a CSV (`ead041d`). | `Por completar` | Carlos Lopez | Done |
+| US-18 | Ver resumen de pedidos (Solicitante) | S3-T16 | Estados del pedido en el tablero | Web: gráfico del comprador con las etapas del flujo (`2d1f15b`, `19124d0`). | `Por completar` | Carlos Lopez | Done |
+| US-10 | Ver pedidos pendientes | S3-T17 | Filtros de solicitudes | Web: filtro por rango de fecha de entrega y por cliente (`8381241`). | `Por completar` | Carlos Lopez | Done |
+| US-07 / US-49 | Confirmar recepción / Asignar recursos a despacho | S3-T18 | Propiedad de la orden | Web: exigir la propiedad de la orden para confirmar, cancelar, recibir o asignar (`5ac0db9`, `350c6db`). | `Por completar` | Carlos Lopez | Done |
+| US-31 | Ver listado de empresas | S3-T19 | Mapa de tanques | Web: marcadores para direcciones de baja confianza, pruebas de ubicación y vista previa de desarrollo (`3b29f56`, `0670897`, `7929aa0`). | `Por completar` | Carlos Lopez, Schneider Delgado | Done |
+| US-47 | Ver Dashboard principal del proveedor | S3-T20 | Solicitudes rechazadas | Web: indicador de solicitudes rechazadas en el tablero (`396a364`). | `Por completar` | Schneider Delgado | Done |
+| — | Informe | S3-T21 | Documentación del informe | Video About-the-Product, evidencia móvil, Registro de Versiones y Student Outcome (`cbcf78c`, `d980e74`, `7dc55cc`, `42a5a00`, `2a89ac9`). | `Por completar` | Samuel Bonifacio, Joseph Rodriguez, Jefferson Castro | Done |
+
+#### 6.2.3.4. Development Evidence for Sprint Review
+
+En el período se integraron en `main` el rol operario en los web services y en la aplicación móvil, la alineación de la aplicación móvil con la API y las mejoras de la aplicación web. La landing page no registra commits entre el 09/11/2026 y el 28/11/2026. Las tablas incluyen los commits de la rama `main` sin los de fusión; las fechas son las de cada commit en hora de Lima. Los commits de documentación del 09/11/2026 en `Report` cierran la entrega AV2 y se describen en 6.2.2.9.
+
+**Web Services** (https://github.com/16518-IoT-PrimeFuel/backend)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on | Autor |
+|---|---|---|---|---|---|---|
+| backend | main | a6d12c0 | docs(api-ledger): resync the REST ledger with the live API | — | 27/11/2026 | Alberto Ponce |
+| backend | main | 77f4416 | feat(iam): add ROLE_OPERATOR and operator account registration | — | 27/11/2026 | Alberto Ponce |
+| backend | main | 1ecc1e7 | feat(fleet): let a provider grant operator access to a driver | — | 27/11/2026 | Alberto Ponce |
+| backend | main | a0bf728 | feat(fulfillment): add receiver name and operator deliveries | — | 27/11/2026 | Alberto Ponce |
+| backend | main | 46fec76 | feat(notification): notify the assigned driver on assignment and cancellation | — | 27/11/2026 | Alberto Ponce |
+| backend | main | 4575f6d | docs: document operator endpoints and update the ledger | — | 27/11/2026 | Alberto Ponce |
+
+**Mobile Application** (https://github.com/16518-IoT-PrimeFuel/Mobile-app)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on | Autor |
+|---|---|---|---|---|---|---|
+| Mobile-app | main | c780b29 | feat(mobile): align corporate theme and typography | — | 10/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 199d87e | fix(mobile): align authenticated API workflows | — | 10/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 72af247 | docs(odd): record API parity verification evidence | — | 10/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 37076c3 | fix(auth): route the API sign-up screen | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | f8f08f6 | fix(auth): wire password recovery and reset route | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 7635381 | feat(auth): derive home variant and route guards from session roles | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 1e72c2d | docs(odd): track mobile flow gaps fix progress | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 1522257 | fix(nav): hide provider-only tabs from buyers | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 29b5df1 | fix(inventory): submit restock requests through the replenishment API | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | a7407c2 | fix(account): load and save company profile and wire security actions | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | a28fde5 | fix(orders): remove actions the backend cannot back | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 988fe14 | docs(odd): track T3, T5, T6 completion | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | b8d7d76 | feat(home): load dashboard numbers from the backend | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 7ab3aa0 | feat(customers): list provider customers from the API | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 944a04b | docs(odd): track T7 and T8 completion | — | 11/11/2026 | Joseph Rodriguez |
+| Mobile-app | main | 787f9a5 | feat(operator): add delivery model and operator API adapters | — | 27/11/2026 | Alberto Ponce |
+| Mobile-app | main | 6410316 | feat(operator): add repository contract, API implementation and notification types | — | 27/11/2026 | Alberto Ponce |
+| Mobile-app | main | e3cc831 | feat(auth): route ROLE_OPERATOR to the operator area with role guards | — | 27/11/2026 | Alberto Ponce |
+| Mobile-app | main | 5b44d84 | feat(operator): add mock repository, providers and alerts polling | — | 27/11/2026 | Alberto Ponce |
+| Mobile-app | main | 4e4b2b3 | feat(operator): add operator screens, safety checklist, incidents, closing rules, alerts and bottom navigation | — | 27/11/2026 | Alberto Ponce |
+| Mobile-app | main | bbd5185 | docs(odd): add mobile-operator-app task with evidence | — | 27/11/2026 | Alberto Ponce |
+
+**Web Application** (https://github.com/16518-IoT-PrimeFuel/frontend)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on | Autor |
+|---|---|---|---|---|---|---|
+| frontend | main | 0457aaa | feat(tanks): add 3D tank gauge component with WebGL support | — | 09/11/2026 | Samuel Bonifacio |
+| frontend | main | 3b29f56 | fix(equipment): show map markers for low-confidence Peruvian addresses | Mapbox rates valid Peruvian addresses as low confidence, so every site without stored coordinates was left without a marker. Keep a single plausible street or district match as an approximate location. | 11/11/2026 | Carlos Lopez |
+| frontend | main | ead041d | feat(telemetry): add real-time MQTT monitoring dashboard | New /mqtt-monitor page with its own menu entry. Connects from the browser to a user-provided broker and base topic over WebSocket (mqtt.js), keeps per-topic history in localStorage, discards duplicate or malformed readings, compares received vs expected sends and exports CSV. | 11/11/2026 | Carlos Lopez |
+| frontend | main | 2d1f15b | feat(dashboard): break buyer orders donut into five flow stages | Pending (PENDING), approved (CONFIRMED), dispatched (DISPATCHED, IN_PROGRESS), finished (PENDING_PAYMENT, PAID, DELIVERED) and rejected (CANCELLED) replace the delivered/active/cancelled buckets for buyers. The provider donut is unchanged. | 11/11/2026 | Carlos Lopez |
+| frontend | main | 8381241 | feat(ordering): filter requests by delivery date range and customer | The date range applies to deliveryDate, the only date a request carries (there is no createdAt). The customer filter uses customerAccountId and shows the buyer company name when the provider's client list resolves it. | 11/11/2026 | Carlos Lopez |
+| frontend | main | 5ac0db9 | fix(ordering): require order ownership to confirm, cancel or receive | The order detail offered confirm and cancel on any order reachable by URL, checking only role and status. Buttons and canAct now require the order to belong to the buyer's company (or, for cancel, the provider's company), as payments already did. | 11/11/2026 | Carlos Lopez |
+| frontend | main | 350c6db | fix(ordering): require order ownership to assign a delivery | The assign and reassign actions on the order detail were offered to any provider. canAssign and canReassign now require order.providerId to match the signed-in provider, which also guards openAssignment, reviewAssignment and assign. | 11/11/2026 | Carlos Lopez |
+| frontend | main | 19124d0 | feat(dashboard): keep only delivered orders as finished in buyer donut | PENDING_PAYMENT and PAID move to the dispatched stage: the buyer receives and pays after dispatch, and only DELIVERED closes the order. The CANCELLED bucket is labelled cancelled instead of rejected, since rejection only exists on requests. | 11/11/2026 | Carlos Lopez |
+| frontend | main | 0670897 | test(equipment): add tank map location tests | — | 11/11/2026 | Schneider Delgado |
+| frontend | main | 396a364 | feat(dashboard): add rejected requests indicator | — | 12/11/2026 | Schneider Delgado |
+| frontend | main | 7929aa0 | test(equipment): add development-only tank map preview | — | 12/11/2026 | Schneider Delgado |
+
+**Informe** (https://github.com/16518-IoT-PrimeFuel/Report)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on | Autor |
+|---|---|---|---|---|---|---|
+| Report | main | cbcf78c | docs: add video link for about-the-product | — | 10/11/2026 | Samuel Bonifacio |
+| Report | main | d980e74 | docs(chapter6): add mobile app evidence to 6.2.2.8 | — | 11/11/2026 | Joseph Rodriguez |
+| Report | main | 7dc55cc | docs:addInfoAboutSO-TB2 | — | 28/11/2026 | Jefferson Castro |
+| Report | main | 42a5a00 | docs:updateInfoTB2 | — | 28/11/2026 | Jefferson Castro |
+| Report | main | 2a89ac9 | docs:addInfoAboutVersionsOfReport&Artifacts | — | 28/11/2026 | Jefferson Castro |
+
+**Fusiones del período.**
+
+| Repository | Commit Id | Pull request o fusión | Committed on |
+|---|---|---|---|
+| Mobile-app | 184995a | Pull request #1, `feat/operator-app` (fusionado por Samuel Bonifacio) | 27/11/2026 |
+| Mobile-app | ad80584, ccf76f1, 3b84003 | Ramas `fix/mobile-flow-gaps` | 11/11/2026 |
+| frontend | 947601c | Pull request #3, `fix/tank-map-locations` (fusionado por Samuel Bonifacio) | 12/11/2026 |
+| Report | 27436b5 | Rama `joseph` | 11/11/2026 |
+| Report | 0a0e234 | Pull request #7, `develop` | 12/11/2026 |
+
+Las capturas siguientes muestran el historial de commits en GitHub.
+
+<div align="center">
+  <img src="assets/chapter-6/sprint-3/commits-backend.png" alt="Commits del repositorio backend del 27/11/2026" width="800"/>
+  <p><em>Figura 6.76: Commits de <code>backend</code> del 27/11/2026: rol operario, entregas, notificaciones y documentación.</em></p>
+</div>
+
+<div align="center">
+  <img src="assets/chapter-6/sprint-3/commits-mobile.png" alt="Commits del repositorio Mobile-app del 27/11/2026" width="800"/>
+  <p><em>Figura 6.77: Commits de <code>Mobile-app</code> del 27/11/2026: área del operario y fusión del pull request #1.</em></p>
+</div>
+
+<div align="center">
+  <img src="assets/chapter-6/sprint-3/commits-mobile-10-11.png" alt="Commits del repositorio Mobile-app del 10 y 11/11/2026" width="800"/>
+  <p><em>Figura 6.78: Commits de <code>Mobile-app</code> del 10 y 11/11/2026: alineación de la aplicación móvil con la API.</em></p>
+</div>
+
+<div align="center">
+  <img src="assets/chapter-6/sprint-3/commits-frontend.png" alt="Commits del repositorio frontend entre el 09/11/2026 y el 28/11/2026" width="800"/>
+  <p><em>Figura 6.79: Commits de <code>frontend</code>: indicador 3D, monitoreo MQTT, tablero, filtros, control de órdenes y mapa.</em></p>
+</div>
+
+<div align="center">
+  <img src="assets/chapter-6/sprint-3/commits-report.png" alt="Commits del repositorio del informe entre el 09/11/2026 y el 28/11/2026" width="800"/>
+  <p><em>Figura 6.80: Commits del repositorio del informe en el período.</em></p>
+</div>
+
+#### 6.2.3.5. Testing Suite Evidence for Sprint Review
+
+Las pruebas del sprint son unitarias, de integración y de componentes. Los resultados citados son los que el equipo registró en cada repositorio; no se volvieron a ejecutar para este informe. No hay archivos `.feature` de Gherkin en `backend`, `frontend` ni `Mobile-app`: las pruebas de aceptación BDD quedan `Por completar`.
+
+| Repository | Pruebas del sprint | Clases y comportamientos |
+|---|---|---|
+| backend | `OperatorRoleSignUpTest`, `CurrentUserAccessTest` | Rol `ROLE_OPERATOR`, rechazo del rol en el registro público e identidad del operario. |
+| backend | `DriverAccessControllerTest`, `DriverAccessConcurrencyTest` | Acceso de operario para un conductor, autorización y peticiones simultáneas. |
+| backend | `OperatorDeliveriesControllerTest`, `DeliveryReceiverNameTest` | Entregas propias, transiciones, autorización y nombre del receptor. |
+| backend | `DriverDeliveryNotificationTest` | Notificaciones de asignación y cancelación al conductor. |
+| backend | `ApiLedgerSelfCheckTest`, `OpenApiSnapshotTest` | Coincidencia entre el ledger, la instantánea OpenAPI y las rutas. |
+| Mobile-app | `test/operator_*_test.dart` y pruebas de repositorios y notificaciones | Modelo y API del operario, guardas por rol, lista y detalle de entregas, lista de verificación, incidentes, alertas y navegación. |
+| Mobile-app | `auth_api_parity_test`, `signup_routes_test`, `reset_route_test`, `role_routing_test`, `bottom_nav_roles_test`, `restock_page_test`, `account_profile_security_test`, `home_summary_test`, `provider_customers_test`, entre otras | Flujos de la aplicación móvil conectados a la API. |
+| frontend | `slosh.spec.ts`, `channel-history.spec.ts` | Movimiento del indicador 3D e historial de lecturas MQTT. |
+| frontend | `dashboard.spec.ts`, `request-list.spec.ts`, `order-detail.spec.ts` | Estados del tablero, filtros y control de propiedad de la orden. |
+| frontend | `site-geocoding.spec.ts`, `tank-map.spec.ts` | Geocodificación y ubicación de tanques en el mapa. |
+
+| Repository | Resultado registrado | Fuente |
+|---|---|---|
+| backend | 371 de 371 pruebas sin fallos con `mvnw test` (JDK 26), 4 omitidas por requerir MySQL | `roadmap-checklist.md` (`4575f6d`, 27/11/2026) |
+| Mobile-app | `flutter test`: 144 pruebas, 0 fallos (11/11/2026); 318 pruebas, 0 fallos (27/11/2026). `flutter analyze`: 17 avisos preexistentes | `odd/tasks/mobile-flow-gaps-fix.md` y `odd/tasks/mobile-operator-app.md` |
+| frontend | `Por completar` | Sin ejecución registrada del sprint |
+
+Los commits relacionados con pruebas son:
+
+| Repository | Branch | Commit Id | Commit Message | Committed on |
+|---|---|---|---|---|
+| backend | main | 77f4416 | feat(iam): add ROLE_OPERATOR and operator account registration | 27/11/2026 |
+| backend | main | 1ecc1e7 | feat(fleet): let a provider grant operator access to a driver | 27/11/2026 |
+| backend | main | a0bf728 | feat(fulfillment): add receiver name and operator deliveries | 27/11/2026 |
+| backend | main | 46fec76 | feat(notification): notify the assigned driver on assignment and cancellation | 27/11/2026 |
+| backend | main | 4575f6d | docs: document operator endpoints and update the ledger | 27/11/2026 |
+| Mobile-app | main | 4e4b2b3 | feat(operator): add operator screens, safety checklist, incidents, closing rules, alerts and bottom navigation | 27/11/2026 |
+| Mobile-app | main | 7ab3aa0 | feat(customers): list provider customers from the API | 11/11/2026 |
+| frontend | main | 0670897 | test(equipment): add tank map location tests | 11/11/2026 |
+| frontend | main | 7929aa0 | test(equipment): add development-only tank map preview | 12/11/2026 |
+
+La captura de la ejecución de las pruebas del Sprint 3 queda `Por completar`.
+
+#### 6.2.3.6. Execution Evidence for Sprint Review
+
+El sprint agrega las siguientes vistas:
+
+1. **Aplicación móvil, operario:** lista y detalle de entregas, lista de verificación de seguridad, registro de incidentes, cierre con volumen y receptor, alertas y cuenta.
+2. **Aplicación móvil, comprador y proveedor:** registro, recuperación de contraseña, inicio con datos del backend, reposición, perfil de empresa y clientes.
+3. **Aplicación web:** indicador 3D del tanque, monitoreo MQTT (`/mqtt-monitor`), estados del pedido en el tablero, solicitudes rechazadas, filtros de solicitudes y mapa de tanques.
+
+Capturas de las vistas de la aplicación móvil: `Por completar`.
+
+Capturas de las vistas de la aplicación web: `Por completar`.
+
+Video de demostración del Sprint 3: `Por completar`.
+
+#### 6.2.3.7. Services Documentation Evidence for Sprint Review
+
+Los web services siguen documentados con OpenAPI y springdoc en https://fulltank-backend.onrender.com/swagger-ui/index.html. El 29/11/2026 el documento desplegado (`/api-docs`) declaraba 130 operaciones sobre 106 rutas, tres más que las 127 del Sprint 2.
+
+| Operación | Método y ruta | Rol | Cuerpo | Respuestas |
+|---|---|---|---|---|
+| Otorgar acceso de operario | `POST /api/drivers/{driverId}/access` | `ROLE_PROVIDER` | `username`, `password` | `201`, `400`, `403`, `404`, `409` |
+| Listar mis entregas | `GET /api/operator/deliveries` | `ROLE_OPERATOR` | — | `200`, `403` |
+| Consultar una de mis entregas | `GET /api/operator/deliveries/{deliveryId}` | `ROLE_OPERATOR` | — | `200`, `403`, `404` |
+
+Además, el operario asignado puede ejecutar `POST /api/deliveries/{deliveryId}/start`, `arrive`, `complete` y `fail`; `cancel` es exclusivo del distribuidor. `complete` recibe `deliveredVolume` y `receiverName`, obligatorio para el operario:
+
+```json
+{ "deliveredVolume": 780.0, "receiverName": "María Quispe" }
+```
+
+El conductor recibe en `GET /api/me/notifications` los tipos `DELIVERY_ASSIGNED` y `DELIVERY_CANCELLED`. Una solicitud a `GET /api/operator/deliveries` sin token respondió `401` el 29/11/2026. La documentación detallada está en `docs/api-ledger/operator-deliveries.md` y `provider-driver-access.md` del repositorio https://github.com/16518-IoT-PrimeFuel/backend (commits `a6d12c0` y `4575f6d`).
+
+<div align="center">
+  <img src="assets/chapter-6/sprint-3/swagger-operator.png" alt="Etiqueta Entregas del operario en Swagger UI" width="800"/>
+  <p><em>Figura 6.81: Endpoints de «Entregas del operario» en el Swagger UI desplegado.</em></p>
+</div>
+
+#### 6.2.3.8. Software Deployment Evidence for Sprint Review
+
+La infraestructura descrita en 6.1.4 no registra cambios en este sprint. El estado se verificó el 29/11/2026 por HTTP y con el historial de despliegues de GitHub.
+
+| Producto | URL | Verificación |
+|---|---|---|
+| Web Services | https://fulltank-backend.onrender.com | `GET /api/health-check` responde `200` con `{"status":"UP","database":"UP"}`; la documentación desplegada incluye los endpoints del operario |
+| Web Application | https://primefuel-frontend-three.vercel.app | `200`; último despliegue de producción en Vercel: commit `947601c` (12/11/2026), último de `main` |
+| Landing Page | https://landing-page-five-navy-33.vercel.app/ | `200`; último despliegue de producción: `79263fe` (08/11/2026), sin cambios en el sprint |
+| Mobile App | `Por completar` | El repositorio no registra *releases* ni despliegues |
+| Fog API / ESP32 | `Por completar` | Sin commits en el sprint y sin dirección pública registrada |
+
+Capturas de los paneles de Render, Vercel y la distribución de la aplicación móvil: `Por completar`.
+
+#### 6.2.3.9. Team Collaboration Insights during Sprint
+
+La tabla resume los commits de cada integrante entre el 09/11/2026 y el 28/11/2026. Se cuentan todas las ramas de cada repositorio, sin repetir un commit en dos ramas e incluyendo los de fusión.
+
+| Team Member | GitHub Username | landing-page | backend | frontend | Mobile-app | Report | Total |
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Rodriguez Parco, Joseph Pablo | eJosR-Coding | — | — | — | 18 | 2 | 20 |
+| Bonifacio Jaramillo, Samuel Jesus | samuelbonifacio015 | — | — | 2 | 1 | 9 | 12 |
+| Ponce Perales, Alberto Alejandro | aponceperales | — | 6 | — | 6 | — | 12 |
+| Lopez Goitia, Carlos Alberto | CarlosAlb101 | — | — | 7 | — | — | 7 |
+| Delgado Carrasco, Schneider Carlos Alberto | schneiderdc | — | — | 3 | — | — | 3 |
+| Castro Pariona, Jefferson Ernesto | JeffersonCastroPariona | — | — | — | — | 3 | 3 |
+| Mejia Aliaga, Katherine Maryory | KathMJ | — | — | — | — | — | 0 |
+| Guerrero Vasquez, Jhon Danny | Feli386 | — | — | — | — | — | 0 |
+
+**Interpretación.**
+
+- **Web services y operario.** Alberto Ponce desarrolló el rol operario en `backend` y en `Mobile-app` (27/11/2026); Samuel Bonifacio fusionó el pull request de la aplicación móvil.
+- **Aplicación móvil.** Joseph Rodriguez alineó la aplicación con la API (10 y 11/11/2026).
+- **Aplicación web.** Carlos Lopez y Schneider Delgado realizaron las mejoras del 11 y 12/11/2026; Samuel Bonifacio aportó el indicador 3D.
+- **Informe.** Registran commits Samuel Bonifacio (9, siete de ellos del 09/11/2026, al cierre del AV2), Jefferson Castro (3) y Joseph Rodriguez (2).
+- **Participación.** Jefferson Castro no registra commits de código en el sprint, y Katherine Mejia y Jhon Guerrero no registran commits en ningún repositorio. Su participación en coordinación debe confirmarse.
+
+Las figuras siguientes son las gráficas de *Insights > Contributors*. GitHub las calcula por semanas, solo sobre la rama principal y sin commits de fusión, por lo que sus totales y tarjetas de autor difieren de la tabla.
+
+<div align="center">
+  <img src="assets/chapter-6/sprint-3/insights-backend.png" alt="Insights del repositorio backend" width="800"/>
+  <p><em>Figura 6.82: <code>backend</code>. La gráfica muestra los seis commits de la última semana, de aponceperales; la barra de la semana del 02/11 es anterior al sprint.</em></p>
+</div>
+
+<div align="center">
+  <img src="assets/chapter-6/sprint-3/insights-frontend.png" alt="Insights del repositorio frontend" width="800"/>
+  <p><em>Figura 6.83: <code>frontend</code>. La actividad se concentra en la semana del 08/11/2026; GitHub no mostró tarjetas por autor para este rango.</em></p>
+</div>
+
+<div align="center">
+  <img src="assets/chapter-6/sprint-3/insights-mobile.png" alt="Insights del repositorio Mobile-app" width="800"/>
+  <p><em>Figura 6.84: <code>Mobile-app</code>. Hay actividad en las semanas del 08/11 y del 22/11/2026; la única tarjeta mostrada es la de aponceperales.</em></p>
+</div>
+
+<div align="center">
+  <img src="assets/chapter-6/sprint-3/insights-report.png" alt="Insights del repositorio del informe" width="800"/>
+  <p><em>Figura 6.85: Repositorio del informe. Hay actividad en las semanas del 08/11 y del 22/11/2026; la única tarjeta mostrada es la de JeffersonCastroPariona.</em></p>
+</div>
+
+#### 6.3. Validation Interviews
 
 #### 6.4. Video About-the-Product
 
-![Video About-the-Product](assets/chapter-6/sprint-2/about-product.png)
+![Video About-the-Product](assets/chapter-6/sprint-2/about-product/about-product.png)
 
 Link: [https://youtu.be/AV7touiROWg?si=qnTZ3ZEFO2vxnV-4](https://youtu.be/AV7touiROWg?si=qnTZ3ZEFO2vxnV-4)
 
@@ -5277,96 +5599,151 @@ Link: [https://youtu.be/AV7touiROWg?si=qnTZ3ZEFO2vxnV-4](https://youtu.be/AV7tou
 
 # Conclusiones
 
-El trabajo realizado permitió convertir la propuesta de FullTank en una solución con un alcance más claro: atender al Distribuidor Logístico de Combustible y facilitar la gestión de sus compradores, tanques, solicitudes de reposición y entregas. La revisión de los requisitos y del backlog ayudó a alinear las historias de usuario con ese objetivo y a retirar funciones que ya no formaban parte de la propuesta, como la telemática de flota y el control de válvulas.
+El trabajo de los Sprints 1 a 3 permitió construir una respuesta en software a las tres partes del Problem Statement del Distribuidor Logístico de Combustible: la falta de visibilidad sobre el nivel de los tanques, la asignación manual de conductor y cisterna, y la ausencia de un registro centralizado de la entrega. FullTank registra tanques y dispositivos, genera solicitudes automáticas por umbral, verifica la capacidad al asignar recursos y conserva el ciclo de estados de cada entrega. La meta de reducir el tiempo de asignación en 40 % y llegar a cero pedidos sin estado de entrega durante tres meses todavía no se ha medido.
 
-El diseño estratégico y técnico dejó una base común para continuar el desarrollo. Los diagramas y la documentación de los bounded contexts describen las principales responsabilidades del sistema, mientras que los wireframes, mock-ups y flujos de usuario muestran cómo se espera que distribuidores y compradores interactúen con la landing page, la aplicación web y la aplicación móvil. El diseño del dispositivo de monitoreo también permitió precisar cómo una lectura de nivel podría convertirse en una solicitud automática de reposición.
+La aplicación web cubre el flujo del distribuidor y del comprador y está desplegada en Vercel, mientras que los web services están desplegados en Render con MySQL en Aiven. En el Sprint 3, la aplicación móvil se alineó con la API y se agregó el rol operario, que permite al conductor iniciar su entrega, registrar la llegada, completarla con el nombre del receptor o declararla fallida. La aplicación móvil no registra una publicación para su distribución.
 
-Durante el Sprint 1 se avanzó en la implementación del flujo web de abastecimiento y se documentaron evidencias de pruebas, uso de Swagger y despliegue de los servicios y la aplicación web. Las capturas y los registros de los repositorios hacen visible ese progreso y facilitan su revisión. El backlog conserva tareas pendientes, por lo que las evidencias presentadas muestran avances concretos del sprint, pero no bastan por sí solas para afirmar que todas las historias previstas quedaron terminadas o que el flujo completo fue validado con usuarios.
+En la parte IoT, el recorrido ESP32, MQTT, Fog API y backend quedó diseñado e implementado en software: el backend recibe lecturas autenticadas sin duplicados, la Fog API las recibe por MQTT o HTTP y las reenvía, y la aplicación web incorporó un tablero de monitoreo MQTT. Sin embargo, el firmware del ESP32 se retiró del repositorio `backend` en el Sprint 2, la Fog API no tiene una dirección pública registrada y el informe no presenta evidencia de una lectura que recorra el flujo completo desde un dispositivo físico.
 
+Las entrevistas de validación (6.3) están pendientes y no hay datos de uso, por lo que ninguna de las suposiciones ni de las hipótesis Lean UX se considera validada. Para las hipótesis H1 y H2 ya existen la solicitud automática por umbral y la solicitud manual de contingencia, pero falta medir si más del 80 % de los pedidos se generan por umbral y si más del 70 % no requieren corrección. Para H3 y H4 se construyeron la aceptación o el rechazo con notificaciones y la asignación con verificación de capacidad, pero falta medir la reducción del 40 % en el tiempo de decisión y la ausencia de cisternas con capacidad insuficiente. Para H5 y H6 se dispone de los estados de la entrega, el registro del operario y las piezas del flujo desde la lectura hasta el cierre, pero falta comprobar que más del 90 % de los pedidos queden con su estado actualizado y que el ciclo total se reduzca.
+
+El trabajo con repositorios por producto, GitFlow y Conventional Commits permitió reconstruir la evidencia de los tres sprints. En los Sprints 2 y 3 faltan registros de planificación y estimación, y la participación en el código fue desigual entre integrantes.
+
+Como recomendaciones para el Roadmap, primero se deben realizar las entrevistas de validación y las evaluaciones heurísticas, y definir la línea base del proceso manual antes de medir las hipótesis. Luego conviene cerrar el flujo IoT: versionar el firmware del ESP32, probar el dispositivo físico de inicio a fin, desplegar la Fog API y usar un broker privado con TLS, credenciales por dispositivo y control de acceso por _topic_. También se recomienda permitir cambiar, revocar y reasignar la cuenta del conductor, evaluar notificaciones _push_, probar la aplicación móvil en dispositivos reales y publicar una versión distribuible, y considerar la compatibilidad del producto y la ruta en la recomendación de recursos. Finalmente, el equipo debe agregar pruebas de aceptación con Gherkin, conservar la evidencia de ejecución, registrar Sprint Planning, estimaciones, Review y Retrospective, y distribuir tareas verificables entre todos los integrantes.
+
+## Video About-the-Team
 
 # Bibliografía
 
-Richardson, C. (2018). _Microservices patterns: With examples in Java_. Manning Publications.
+Adzic, G. (s. f.). _Impact Mapping_. https://www.impactmapping.org/
 
-Ries, E. (2011). _The lean startup: How today's entrepreneurs use continuous innovation to create radically successful businesses_. Crown Business.
+Aiven. (s. f.). _Aiven for MySQL documentation_. https://aiven.io/docs/products/mysql
 
-Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., Grenning, J., Highsmith, J., Hunt, A., Jeffries, R., Kern, J., Marick, B., Martin, R. C., Mellor, S., Schwaber, K., Sutherland, J., & Thomas, D. (2001). _Manifesto for agile software development_. Agile Alliance. https://agilemanifesto.org/
+Angular. (s. f.). _Angular documentation_. https://angular.dev/
 
-OWASP Foundation. (2021). _OWASP top ten_. https://owasp.org/www-project-top-ten/
+Angular. (s. f.). _Angular Material_. https://material.angular.dev/
 
-International Organization for Standardization. (2011). _ISO/IEC 25010:2011 — Systems and software engineering — Systems and software quality requirements and evaluation (SQuaRE) — System and software quality models_. https://www.iso.org/standard/35733.html
+Banks, A., & Gupta, R. (Eds.). (2014). _MQTT version 3.1.1_. OASIS. https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html
 
-QR Code.com. (s.f.). _What is a QR code?_ Denso Wave. https://www.qrcode.com/en/about/
+Brandolini, A. (s. f.). _Introducing EventStorming_. Leanpub. https://www.eventstorming.com/book/
 
-Rappi. (2025). _Rappi: Pide lo que quieras_. https://www.rappi.com.pe
+Brown, S. (s. f.). _The C4 model for visualising software architecture_. https://c4model.com/
 
-PedidosYa. (2025). _PedidosYa Perú_. https://www.pedidosya.com.pe
+CareerFoundry. (s. f.). _What are User Flows in User Experience (UX) Design?_ https://careerfoundry.com/en/blog/ux-design/what-are-user-flows/
 
-Cuponatic. (2025). _Cuponatic: Ofertas, cupones y descuentos_. https://www.cuponatic.com
+Chart.js. (s. f.). _Chart.js documentation_. https://www.chartjs.org/docs/latest/
 
-Miro. (2025). _Miro: The visual workspace for innovation_. https://miro.com
+Cirkit Designer. (s. f.). _Cirkit Designer_. https://www.cirkitdesigner.com/
 
-Google. (2025). _Firebase documentation_. https://firebase.google.com/docs
+Cohn, M. (s. f.). _User Stories_. Mountain Goat Software. https://www.mountaingoatsoftware.com/agile/user-stories
 
-Atlassian. (2025). _Jira software: Project and issue tracking_. https://www.atlassian.com/software/jira
+Cone, M. (s. f.). _The Markdown Guide_. https://www.markdownguide.org/
 
-Visa. (2023). _The future of digital payments in Latin America_. Visa Inc. https://www.visa.com.pe
+Conventional Commits. (s. f.). _Conventional Commits_. https://www.conventionalcommits.org/
 
-Instituto Nacional de Estadística e Informática. (2024). _Estadísticas de tecnologías de información y comunicación en los hogares_. INEI. https://www.inei.gob.pe
+Cucumber. (s. f.). _Gherkin Reference_. https://cucumber.io/docs/gherkin/reference/
 
-Adzic, G. (s.f.). _Impact Mapping_. Recuperado de https://www.impactmapping.org/
+Discord. (s. f.). _Discord_. https://discord.com/
 
-Brandolini, A. (s.f.). _Introducing EventStorming_. Recuperado de https://www.eventstorming.com/
+Docker. (s. f.). _Docker documentation_. https://docs.docker.com/
 
-CareerFoundry. (s.f.). _What are User Flows in User Experience (UX) Design?_. Recuperado de https://careerfoundry.com/en/blog/ux-design/what-are-user-flows/
+Driessen, V. (2010). _A successful Git branching model_. nvie.com. https://nvie.com/posts/a-successful-git-branching-model/
 
-Cohn, M. (s.f.). _User Stories_. Mountain Goat Software. Recuperado de https://www.mountaingoatsoftware.com/agile/user-stories
+DZone. (s. f.). _Acceptance Criteria in Scrum: Explanation, Examples, and Template_. https://dzone.com/articles/acceptance-criteria-in-software-explanation-exampl
 
-Cone, M. (s.f.). _The Markdown Guide_. Recuperado de https://www.markdownguide.org/
+Eclipse Foundation. (s. f.). _Eclipse Mosquitto_. https://mosquitto.org/
 
-Conventional Commits. (s.f.). _Conventional Commits_. Recuperado de https://www.conventionalcommits.org/
+Eclipse Foundation. (s. f.). _Eclipse Paho Java client_. https://eclipse.dev/paho/
 
-Cucumber. (s.f.). _Gherkin Reference_. Recuperado de https://cucumber.io/docs/gherkin/reference/
+Espressif Systems. (s. f.). _Arduino core for the ESP32_. https://docs.espressif.com/projects/arduino-esp32/en/latest/
 
-Driessen, V. (2010). _A successful Git branching model_. nvie.com. Recuperado de https://nvie.com/posts/a-successful-git-branching-model/
+Evans, E. (2004). _Domain-Driven Design: Tackling Complexity in the Heart of Software_. Addison-Wesley Professional.
 
-DZone. (s.f.). _Acceptance Criteria in Scrum: Explanation, Examples, and Template_. Recuperado de https://dzone.com/articles/acceptance-criteria-in-software-explanation-exampl
+Evans, E. (2015). _Domain-driven design reference: Definitions and pattern summaries_. Domain Language. https://www.domainlanguage.com/ddd/reference/
 
-Evans, E. (2004). _Domain-Driven Design: Tackling Complexity in the Heart of Software_. Addison-Wesley Professional. Recuperado de https://www.oreilly.com/library/view/domain-driven-design-tackling/0321125215/
+Figma. (s. f.). _Figma_. https://www.figma.com/
 
-Fowler, M. (2006). _Ubiquitous Language_. Recuperado de https://martinfowler.com/bliki/UbiquitousLanguage.html
+Flutter. (s. f.). _Flutter documentation_. https://docs.flutter.dev/
 
-Google. (s.f.). _Google HTML/CSS Style Guide_. Recuperado de https://google.github.io/styleguide/htmlcssguide.html
+Fowler, M. (2006). _Ubiquitous Language_. https://martinfowler.com/bliki/UbiquitousLanguage.html
 
-Google. (s.f.). _Google JavaScript Style Guide_. Recuperado de https://google.github.io/styleguide/jsguide.html
+FuelCloud. (s. f.). _FuelCloud_. https://www.fuelcloud.com/
 
-Gothelf, J., & Seiden, J. (2021). _Lean UX: Designing Great Products with Agile Teams_ (3rd ed.). O'Reilly Media. Recuperado de https://www.oreilly.com/library/view/lean-ux-2nd/9781491953594/
+GitHub. (s. f.). _GitHub documentation_. https://docs.github.com/
 
-HubSpot. (s.f.). _Full List of Meta Tags, Why They Matter for SEO & How to Write Them_. Recuperado de https://blog.hubspot.com/marketing/meta-tags
+Google. (s. f.). _Google HTML/CSS Style Guide_. https://google.github.io/styleguide/htmlcssguide.html
 
-IBM Design. (s.f.). _Empathy Map_. Enterprise Design Thinking. Recuperado de https://www.ibm.com/design/thinking/page/toolkit/activity/empathy-map
+Google. (s. f.). _Google Java style guide_. https://google.github.io/styleguide/javaguide.html
 
-IBM Design. (s.f.). _As-is Scenario Map_. Enterprise Design Thinking. Recuperado de https://www.ibm.com/design/thinking/page/toolkit/activity/as-is-scenario-map
+Gothelf, J., & Seiden, J. (2021). _Lean UX: Designing great products with agile teams_ (3rd ed.). O'Reilly Media.
 
-Martin, R. C. (2017). _Clean Architecture: A Craftsman's Guide to Software Structure and Design_. Prentice Hall. Recuperado de https://www.oreilly.com/library/view/clean-architecture-a/9780134494272/
+Gurtam. (s. f.). _Wialon_. https://wialon.com/
 
-Mendel, J. (s.f.). _Seriously, what's your (startup's) problem?_. Medium. Recuperado de https://medium.com/@jakemendel/seriously-whats-your-startup-s-problem-b3a884c54ab4
+HiveMQ. (s. f.). _Public MQTT broker_. https://www.hivemq.com/mqtt/public-mqtt-broker/
 
-Nielsen Norman Group. (1994). _10 Usability Heuristics for User Interface Design_. Recuperado de https://www.nngroup.com/articles/ten-usability-heuristics/
+HubSpot. (s. f.). _Full List of Meta Tags, Why They Matter for SEO & How to Write Them_. https://blog.hubspot.com/marketing/meta-tags
 
-Nielsen Norman Group. (2016). _The Four Dimensions of Tone of Voice_. Recuperado de https://www.nngroup.com/articles/tone-of-voice-dimensions/
+IBM Design. (s. f.). _As-is Scenario Map_. Enterprise Design Thinking. https://www.ibm.com/design/thinking/page/toolkit/activity/as-is-scenario-map
 
-Preston-Werner, T. (s.f.). _Semantic Versioning 2.0.0_. Recuperado de https://semver.org/
+IBM Design. (s. f.). _Empathy Map_. Enterprise Design Thinking. https://www.ibm.com/design/thinking/page/toolkit/activity/empathy-map
 
-Progressa Lean. (s.f.). _5W+2H - Técnica de análisis de problemas_. Recuperado de https://www.progressalean.com/5w2h-tecnica-de-analisis-de-problemas/
+Jones, M., Bradley, J., & Sakimura, N. (2015). _JSON Web Token (JWT)_ (RFC 7519). Internet Engineering Task Force. https://doi.org/10.17487/RFC7519
 
-Refactoring.Guru. (s.f.). _Design Patterns_. Recuperado de https://refactoring.guru/es/design-patterns
+JUnit. (s. f.). _JUnit user guide_. https://docs.junit.org/current/user-guide/
 
-UXPressia. (s.f.). _User vs. Buyer Persona: Differences and free template_. Recuperado de https://uxpressia.com/blog/user-persona-vs-buyer-persona-difference
+Mapbox. (s. f.). _Mapbox documentation_. https://docs.mapbox.com/
 
-Vernon, V. (2016). _Domain-Driven Design Distilled_. Addison-Wesley Professional. Recuperado de https://www.oreilly.com/library/view/domain-driven-design-distilled/9780134434964/
+Mendel, J. (s. f.). _Seriously, what's your (startup's) problem?_ Medium. https://medium.com/@jakemendel/seriously-whats-your-startup-s-problem-b3a884c54ab4
 
-Vernon, V. (s.f.). _Domain-Driven Design Reference_. Recuperado de https://domainlanguage.com/ddd/reference/
+Miro. (s. f.). _Miro_. https://miro.com/
+
+MQTT.js. (s. f.). _MQTT.js_. https://github.com/mqttjs/MQTT.js
+
+ngx-translate. (s. f.). _ngx-translate documentation_. https://ngx-translate.org/
+
+Nielsen Norman Group. (2016). _The Four Dimensions of Tone of Voice_. https://www.nngroup.com/articles/tone-of-voice-dimensions/
+
+OpenAPI Initiative. (s. f.). _OpenAPI specification_. https://spec.openapis.org/oas/latest.html
+
+Oracle. (s. f.). _MySQL 8.0 reference manual_. https://dev.mysql.com/doc/refman/8.0/en/
+
+PlantUML. (s. f.). _PlantUML_. https://plantuml.com/
+
+Preston-Werner, T. (s. f.). _Semantic Versioning 2.0.0_. https://semver.org/
+
+Progressa Lean. (s. f.). _5W+2H - Técnica de análisis de problemas_. https://www.progressalean.com/5w2h-tecnica-de-analisis-de-problemas/
+
+Redgate. (s. f.). _Flyway documentation_. https://documentation.red-gate.com/flyway
+
+Render. (s. f.). _Render documentation_. https://render.com/docs
+
+Rousselet, R. (s. f.). _Riverpod_. https://riverpod.dev/
+
+Schwaber, K., & Sutherland, J. (2020). _The Scrum guide_. https://scrumguides.org/scrum-guide.html
+
+SmartBear Software. (s. f.). _Swagger UI_. https://swagger.io/tools/swagger-ui/
+
+Spring. (s. f.). _Spring Boot reference documentation_. https://docs.spring.io/spring-boot/
+
+springdoc. (s. f.). _springdoc-openapi_. https://springdoc.org/
+
+Structurizr. (s. f.). _Structurizr documentation_. https://docs.structurizr.com/
+
+Three.js. (s. f.). _Three.js documentation_. https://threejs.org/docs/
+
+TNG Technology Consulting. (s. f.). _ArchUnit user guide_. https://www.archunit.org/userguide/html/000_Index.html
+
+Trello. (s. f.). _Trello_. https://trello.com/
+
+UXPressia. (s. f.). _User vs. Buyer Persona: Differences and free template_. https://uxpressia.com/blog/user-persona-vs-buyer-persona-difference
+
+Vercel. (s. f.). _Vercel documentation_. https://vercel.com/docs
+
+Vernon, V. (2016). _Domain-Driven Design Distilled_. Addison-Wesley Professional.
+
+Vitest. (s. f.). _Vitest_. https://vitest.dev/
+
+Zavgar. (s. f.). _Zavgar_. https://zavgar.online/
 
 # Anexos
 
