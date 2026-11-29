@@ -727,7 +727,7 @@ El actor principal es el **Distribuidor Logístico de Combustible**, representad
 * **I3 — Utilizar correctamente la flota:** el planificador obtiene una recomendación de conductor y cisterna considerando capacidad, disponibilidad, habilitación, compatibilidad y ruta.
 * **I4 — Entregar con seguridad y evidencia:** el operador supervisa la telemetría, controla las válvulas y conserva la cadena de eventos hasta la recepción.
 
-Los entregables se agrupan en las épicas del apartado 3.1: **EP02 Activación IoT y Solicitudes Automáticas**, **EP03 Aceptación y Gestión del Pedido del Distribuidor**, **EP08 Asignación de Recursos y Despacho** y **EP16 Telemetría, Seguridad y Trazabilidad**. Las épicas transversales de IAM, Notification, Reporting, Inventory y Catalog habilitan estos entregables. Cada historia de usuario se vincula con una de estas necesidades y no se crea como una función aislada; por ejemplo, US-50 resuelve I1, US-10/US-11/US-42 resuelven I2, US-22/US-44/US-45/US-49 resuelven I3 y US-51 a US-55 resuelven I4.
+Los entregables se agrupan en las épicas de la sección 3.1: **EP02 Activación IoT y Solicitudes Automáticas**, **EP03 Aceptación y Gestión del Pedido del Distribuidor**, **EP08 Asignación de Recursos y Despacho** y **EP16 Telemetría, Seguridad y Trazabilidad**. Las épicas transversales de IAM, Notification, Reporting, Inventory y Catalog habilitan estos entregables. Cada historia de usuario se vincula con una de estas necesidades y no se crea como una función aislada; por ejemplo, US-50 resuelve I1, US-10/US-11/US-42 resuelven I2, US-22/US-44/US-45/US-49 resuelven I3 y US-51 a US-55 resuelven I4.
 
 
  <img src="../assets/chapter-3/impactMapping.png" alt="ImpactMapping de los userPersona"/>
