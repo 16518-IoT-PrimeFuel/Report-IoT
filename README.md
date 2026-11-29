@@ -6,7 +6,7 @@
   <p><strong>Desarrollo de Soluciones IOT</strong></p>
   <p>NRC</p>
   <p><strong>16518</strong></p>
-  <h2>Informe de AV 2</h2>
+  <h2>Informe de TB 2</h2>
   <p>Docente</p>
   <p><strong>Sanchez Portugal, Jimmy Enrique</strong></p>
   <p>Equipo</p>
@@ -341,6 +341,16 @@
       - [6.2.2.7. Services Documentation Evidence for Sprint Review](docs/chapter6.md#6227-services-documentation-evidence-for-sprint-review)
       - [6.2.2.8. Software Deployment Evidence for Sprint Review](docs/chapter6.md#6228-software-deployment-evidence-for-sprint-review)
       - [6.2.2.9. Team Collaboration Insights during Sprint](docs/chapter6.md#6229-team-collaboration-insights-during-sprint)
+    - [6.2.3. Sprint 3](docs/chapter6.md#623-sprint-3)
+      - [6.2.3.1. Sprint Planning 3](docs/chapter6.md#6231-sprint-planning-3)
+      - [6.2.3.2. Aspect Leaders and Collaborators](docs/chapter6.md#6232-aspect-leaders-and-collaborators)
+      - [6.2.3.3. Sprint Backlog 3](docs/chapter6.md#6233-sprint-backlog-3)
+      - [6.2.3.4. Development Evidence for Sprint Review](docs/chapter6.md#6234-development-evidence-for-sprint-review)
+      - [6.2.3.5. Testing Suite Evidence for Sprint Review](docs/chapter6.md#6235-testing-suite-evidence-for-sprint-review)
+      - [6.2.3.6. Execution Evidence for Sprint Review](docs/chapter6.md#6236-execution-evidence-for-sprint-review)
+      - [6.2.3.7. Services Documentation Evidence for Sprint Review](docs/chapter6.md#6237-services-documentation-evidence-for-sprint-review)
+      - [6.2.3.8. Software Deployment Evidence for Sprint Review](docs/chapter6.md#6238-software-deployment-evidence-for-sprint-review)
+      - [6.2.3.9. Team Collaboration Insights during Sprint](docs/chapter6.md#6239-team-collaboration-insights-during-sprint)
   - [6.3. Validation Interviews](docs/chapter6.md#63-validation-interviews)
     - 6.3.1. Diseño de Entrevistas.
     - 6.3.2. Registro de Entrevistas.
@@ -354,6 +364,8 @@
 
 ## Student Outcome
 
+El curso contribuye al cumplimiento del Student Outcome ABET: ABET – EAC - Student Outcome 5. Criterio: La capacidad de funcionar efectivamente en un equipo cuyos miembros juntos proporcionan liderazgo, crean un entorno de colaboración e inclusivo, establecen objetivos, planifican tareas y cumplen objetivos. En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 5.
+
 <table border="1">
   <thead>
     <tr>
@@ -364,145 +376,129 @@
   </thead>
   <tbody>
     <tr>
-      <td width="25%"><b>Comunica oralmente con efectividad a rangos de audiencia</b></td>
+      <td width="25%"><b>Trabaja en equipo para proporcionar liderazgo en forma conjunta</b></td>
       <td>
-        <b>AV1</b><br>
         <b>Bonifacio Jaramillo Samuel Jesus</b><br>
-        Participó en las reuniones de coordinación del equipo y comunicó propuestas para el avance del proyecto mediante nuestro canal de Discord.<br>
-        <b>Castro Pariona Jefferson Ernesto</b><br>
-        Participó en las entrevistas con los usuarios y en las reuniones de coordinación, comunicando hallazgos e ideas para los entregables del proyecto.<br>
-        <b>Mejia Aliaga Katherine Maryory</b><br>
-        Participó en las reuniones del equipo y comunicó propuestas para organizar el desarrollo de los entregables y mejorar la solución.<br>
-        <b>Ponce Perales Alberto Alejandro</b><br>
-        Participó en las sesiones de brainstorming y comunicó ideas para definir y mejorar las funcionalidades del proyecto.<br>
-        <b>Delgado Carrasco Schneider Carlos Alberto</b><br>
-        Participó en las reuniones de coordinación y comunicó aportes para el desarrollo de la solución y la organización del trabajo.<br>
-        <b>Lopez Goitia Carlos Alberto</b><br>
-        Participó en las reuniones de coordinación del equipo, exponiendo el estado de avance del informe y comunicando aportes para la organización de los entregables.<br>
-        <b>Guerrero Vasquez Jhon Danny</b><br>
-        Nuevo integrante que se incorporó al equipo.<br>
+        <i>AV1:</i> Propuso al equipo acciones para el avance del proyecto en las reuniones de coordinación y en el canal de Discord, aportando a la conducción conjunta del trabajo.<br>
+        <i>TB1:</i> Coordinó el avance del Sprint 1 en las reuniones y por Discord, y lideró las decisiones de backend, frontend y despliegue en Render, Aiven y Vercel, explicándolas al equipo.<br>
+        <i>AV2:</i> Coordinó el Sprint Review 2 en las reuniones y por Discord, y condujo las decisiones sobre las nuevas versiones desplegadas, explicando el avance al equipo.<br>
+        <i>TB2:</i> Integró el trabajo de otros integrantes al fusionar los pull requests de la aplicación móvil (#1), del mapa de tanques (#3) y del informe (#7).<br>
         <br>
-        <b>TB1</b><br>
-        <b>Bonifacio Jaramillo Samuel Jesus</b><br>
-        Coordinó el avance del Sprint 1 en las reuniones y por Discord, y explicó al equipo las decisiones de backend, frontend y despliegue en Render, Aiven y Vercel.<br>
         <b>Castro Pariona Jefferson Ernesto</b><br>
-        Participó en el Sprint Planning y comunicó los cambios de la landing page para el Distribuidor Logístico de Combustible.<br>
+        <i>AV1:</i> Compartió con el equipo los hallazgos e ideas obtenidos en las entrevistas con usuarios y en las reuniones de coordinación, orientando las decisiones sobre los entregables.<br>
+        <i>TB1:</i> Participó en el Sprint Planning y propuso al equipo los cambios de la landing page para el Distribuidor Logístico de Combustible.<br>
+        <i>AV2:</i> Participó en el Sprint Planning 2 y planteó al equipo los cambios de la nueva versión de la landing page.<br>
+        <i>TB2:</i> Participó en las reuniones de coordinación y comunicó los avances finales de la landing page y de los entregables, ayudando a explicar el estado final de la solución a partir de las evidencias.<br>
+        <br>
         <b>Mejia Aliaga Katherine Maryory</b><br>
-        Participó en el Sprint Planning y en las reuniones de coordinación, aportando criterios para el diseño UI/UX y la coherencia del informe.<br>
+        <i>AV1:</i> Propuso en las reuniones formas de organizar el desarrollo de los entregables y de mejorar la solución.<br>
+        <i>TB1:</i> Participó en el Sprint Planning y en las reuniones de coordinación, aportando criterios para el diseño UI/UX.<br>
+        <i>AV2:</i> Participó en el diseño de las entrevistas de validación y comunicó sus aportes al equipo.<br>
+        <i>TB2:</i> Participación en las reuniones de coordinación del Sprint 3: <code>Por completar</code>.<br>
+        <br>
         <b>Ponce Perales Alberto Alejandro</b><br>
-        Preparó y expuso el Sprint Planning 1, y comunicó al equipo las decisiones de alcance, UI/UX y estructura de los capítulos V y VI.<br>
+        <i>AV1:</i> Propuso ideas en las sesiones de <i>brainstorming</i> para definir y mejorar las funcionalidades del proyecto.<br>
+        <i>TB1:</i> Preparó y expuso el Sprint Planning 1, y guio las decisiones de alcance, UI/UX y estructura de los capítulos V y VI.<br>
+        <i>AV2:</i> Preparó y expuso el Sprint Planning 2, y organizó con el equipo el alcance, el backlog y la estructura de las secciones del Sprint 2.<br>
+        <i>TB2:</i> Lideró el rol operario del Sprint 3, de los web services a la aplicación móvil.<br>
+        <br>
         <b>Delgado Carrasco Schneider Carlos Alberto</b><br>
-        Participó en las reuniones de coordinación y presentó el avance de wireframes y mock-ups de landing, web y móvil.<br>
+        <i>AV1:</i> Aportó en las reuniones de coordinación propuestas para el desarrollo de la solución y la organización del trabajo.<br>
+        <i>TB1:</i> Presentó en las reuniones de coordinación el avance de wireframes y mock-ups de landing, web y móvil.<br>
+        <i>AV2:</i> Presentó en las reuniones de revisión las evidencias de desarrollo, pruebas y ejecución del Sprint 2.<br>
+        <i>TB2:</i> Colaboró en la mejora de la aplicación web desde la rama <code>fix/tank-map-locations</code>, integrada mediante el pull request #3.<br>
+        <br>
         <b>Lopez Goitia Carlos Alberto</b><br>
-        Participó en las reuniones de coordinación, exponiendo el avance de wireflows, mock-ups y evidencias del capítulo VI.<br>
+        <i>AV1:</i> Expuso en las reuniones el estado de avance del informe y propuso cómo organizar los entregables.<br>
+        <i>TB1:</i> Expuso en las reuniones de coordinación el avance de wireflows, mock-ups y evidencias del capítulo VI.<br>
+        <i>AV2:</i> Expuso en las reuniones de coordinación la documentación de servicios, el despliegue y los guiones de los videos.<br>
+        <i>TB2:</i> Lideró las mejoras de la aplicación web del Sprint 3.<br>
+        <br>
         <b>Rodriguez Parco Joseph Pablo</b><br>
-        Participó en el Sprint Planning y coordinó con el equipo las decisiones de los web services (ingesta IoT, solicitudes y ciclo de entrega).<br>
-        <b>Guerrero Vasquez Jhon Danny</b><br>
-        Se incorporó al equipo durante este entregable y se alineó su participación en las reuniones de coordinación.<br>
+        <i>AV1:</i> Aportó al diseño conjunto de la solución con la documentación del <i>bounded context</i> IAM, integrada en <code>develop</code> con el trabajo del equipo.<br>
+        <i>TB1:</i> Participó en el Sprint Planning y coordinó con el equipo las decisiones de los web services (ingesta IoT, solicitudes y ciclo de entrega).<br>
+        <i>AV2:</i> Participó en el Sprint Planning 2 y coordinó con el equipo las decisiones de los web services y su nueva versión desplegada.<br>
+        <i>TB2:</i> Lideró la alineación de la aplicación móvil con la API y la integró en <code>main</code>.<br>
         <br>
-        <b>AV2</b><br>
-        <b>Bonifacio Jaramillo Samuel Jesus</b><br>
-        Coordinó el Sprint Review 2 en las reuniones y por Discord, y explicó al equipo el avance del Sprint 2 y las decisiones de despliegue de la nueva landing page, las aplicaciones web y las demás aplicaciones del alcance.<br>
-        <b>Castro Pariona Jefferson Ernesto</b><br>
-        Participó en el Sprint Planning 2 y comunicó los cambios de la nueva versión de la landing page para el Distribuidor Logístico de Combustible.<br>
-        <b>Mejia Aliaga Katherine Maryory</b><br>
-        Participó en el diseño de las entrevistas de validación y comunicó al equipo los hallazgos y las evaluaciones según heurísticas.<br>
-        <b>Ponce Perales Alberto Alejandro</b><br>
-        Preparó y expuso el Sprint Planning 2, y comunicó al equipo el alcance, el backlog y la estructura de las secciones del Sprint 2 y de las entrevistas de validación.<br>
-        <b>Delgado Carrasco Schneider Carlos Alberto</b><br>
-        Participó en las reuniones de revisión y presentó las evidencias de desarrollo, pruebas y ejecución del Sprint 2.<br>
-        <b>Lopez Goitia Carlos Alberto</b><br>
-        Participó en las reuniones de coordinación, exponiendo la documentación de servicios, el despliegue y los guiones de los videos About-the-Product y About-the-Team.<br>
-        <b>Rodriguez Parco Joseph Pablo</b><br>
-        Participó en el Sprint Planning 2 y coordinó con el equipo las decisiones de los web services, su documentación y su nueva versión desplegada.<br>
         <b>Guerrero Vasquez Jhon Danny</b><br>
-        Participó en las reuniones de coordinación y presentó la validación de la nueva versión del frontend, de la landing page y de las demás aplicaciones del alcance.<br>
+        <i>AV1:</i> Se incorporó al equipo como nuevo integrante.<br>
+        <i>TB1:</i> Se integró a las reuniones de coordinación y se acordó su participación en el equipo.<br>
+        <i>AV2:</i> Presentó en las reuniones de coordinación la validación de la nueva versión del frontend, de la landing page y de las demás aplicaciones.<br>
+        <i>TB2:</i> Participación en las reuniones de coordinación del Sprint 3: <code>Por completar</code>.<br>
         <br>
-        <b>TB2</b><br>
-        <b>Castro Pariona Jefferson Ernesto</b><br>
-        Durante el Sprint 3, participé en las reuniones de coordinación y comuniqué los avances finales de la landing page y de los entregables del proyecto. También aporté en la revisión de las evidencias y en la presentación de las decisiones tomadas a partir de las pruebas y la validación, ayudando a explicar con claridad el estado final de la solución.<br>
       </td>
       <td>
         <b>AV1</b><br>
-        La participación en reuniones, entrevistas y sesiones de brainstorming permitió al equipo fortalecer su capacidad para comunicar ideas, hallazgos y propuestas de manera clara, coordinar acuerdos y colaborar en la definición de la solución.<br>
+        Las reuniones, entrevistas y sesiones de <i>brainstorming</i> permitieron que las propuestas surgieran de distintos integrantes y que las decisiones sobre la solución se tomaran en conjunto.<br>
         <b>TB1</b><br>
-        El Sprint Planning y las reuniones de seguimiento sirvieron para acordar alcance, diseño e implementación, y dejar esas decisiones entendidas por todo el equipo.<br>
+        En el Sprint 1 el liderazgo se repartió por frentes (planificación, implementación, diseño y landing), y cada responsable expuso sus decisiones al equipo.<br>
         <b>AV2</b><br>
-        El Sprint Planning 2, el Sprint Review y las entrevistas de validación sirvieron para explicar el avance del producto, los despliegues y los hallazgos de usabilidad de forma entendida por todo el equipo.
-        <br>
+        En el Sprint 2 los responsables de cada frente presentaron su avance en la planificación y las revisiones, lo que mantuvo una conducción compartida.<br>
         <b>TB2</b><br>
-        La participación durante el Sprint 3 fortaleció la comunicación oral al presentar los avances finales de la landing page, explicar las evidencias de validación y relacionar las decisiones de implementación con los objetivos del proyecto. Esto permitió comunicar el estado de la solución de manera clara durante las reuniones y revisiones del entregable.
+        En el Sprint 3 hubo responsables distintos para el rol operario, la aplicación móvil, la aplicación web y el informe, con integración mediante pull requests. La participación fue desigual y es una oportunidad de mejora.<br>
       </td>
     </tr>
     <tr>
-      <td width="25%"><b>Comunica por escrito con efectividad a diferentes rangos de audiencia</b></td>
+      <td width="25%"><b>Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos</b></td>
       <td>
-        <b>AV1</b><br>
         <b>Bonifacio Jaramillo Samuel Jesus</b><br>
-        Redactó y revisó contenido técnico del informe, procurando que las ideas y propuestas del proyecto fueran claras para el lector.<br>
-        <b>Castro Pariona Jefferson Ernesto</b><br>
-        Apoyó en la redacción y documentación del proyecto, especialmente en la organización de entrevistas, análisis y entregables.<br>
-        <b>Mejia Aliaga Katherine Maryory</b><br>
-        Contribuyó en la redacción y revisión de los contenidos del informe para mantener claridad y coherencia entre sus secciones.<br>
-        <b>Ponce Perales Alberto Alejandro</b><br>
-        Contribuyó en la redacción y revisión de contenidos, aportando ideas para mejorar la explicación de la solución.<br>
-        <b>Delgado Carrasco Schneider Carlos Alberto</b><br>
-        Apoyó en la elaboración y revisión del informe, verificando que la información técnica y las propuestas estuvieran documentadas.<br>
-        <b>Lopez Goitia Carlos Alberto</b><br>
-        Redactó documentación técnica del proyecto, incluyendo la conversión del README a PDF y los scripts de video del entregable, procurando que la información fuera clara y comprensible para el lector.<br>
-        <b>Guerrero Vasquez Jhon Danny</b><br>
-        Nuevo integrante del equipo, colaborativo respecto a la documentación y también contribuyo al analisis del frontend.<br>
+        <i>AV1:</i> Colaboró en la redacción y revisión del contenido técnico del informe para que las propuestas del equipo quedaran claras y la entrega se cumpliera.<br>
+        <i>TB1:</i> Cumplió las tareas del capítulo VI (configuración, implementación y evidencias de despliegue) y corrigió figuras del informe.<br>
+        <i>AV2:</i> Cumplió la meta de documentar la evidencia del Sprint 2 en el capítulo VI: desarrollo, pruebas, ejecución y despliegue.<br>
+        <i>TB2:</i> Aportó el indicador 3D del tanque en la aplicación web y el enlace del video About-the-Product en el informe.<br>
         <br>
-        <b>TB1</b><br>
-        <b>Bonifacio Jaramillo Samuel Jesus</b><br>
-        Redactó y revisó contenido técnico del capítulo VI (configuración, implementación y evidencias de despliegue) y corrigió figuras del informe.<br>
         <b>Castro Pariona Jefferson Ernesto</b><br>
-        Documentó el enfoque de la landing hacia el Distribuidor Logístico de Combustible y colaboró en la redacción del informe.<br>
+        <i>AV1:</i> Apoyó en la organización de las entrevistas, el análisis y los entregables del proyecto.<br>
+        <i>TB1:</i> Documentó el enfoque de la landing hacia el Distribuidor Logístico de Combustible y colaboró en la redacción del informe.<br>
+        <i>AV2:</i> Documentó la nueva versión de la landing page y colaboró en la redacción de las secciones de despliegue y de entrevistas de validación.<br>
+        <i>TB2:</i> Actualizó el Registro de Versiones del Informe y la sección Student Outcome, y revisó la coherencia entre los artefactos, el producto y los objetivos del entregable.<br>
+        <br>
         <b>Mejia Aliaga Katherine Maryory</b><br>
-        Contribuyó en la revisión de los capítulos V y VI para mantener coherencia entre el diseño, el informe y el alcance del sprint.<br>
+        <i>AV1:</i> Contribuyó en la redacción y revisión del informe para mantener claridad y coherencia entre sus secciones.<br>
+        <i>TB1:</i> Revisó los capítulos V y VI para mantener la coherencia entre el diseño, el informe y el alcance del sprint.<br>
+        <i>AV2:</i> Revisó la coherencia del informe actualizado.<br>
+        <i>TB2:</i> Revisó la coherencia del informe actualizado.<br>
+        <br>
         <b>Ponce Perales Alberto Alejandro</b><br>
-        Redactó los capítulos V y VI y actualizó los capítulos I y II: quitó telemática y control de válvulas, y simplificó el seguimiento de entregas.<br>
+        <i>AV1:</i> Contribuyó en la redacción y revisión de contenidos para mejorar la explicación de la solución.<br>
+        <i>TB1:</i> Redactó los capítulos V y VI y actualizó los capítulos I y II: quitó telemática y control de válvulas, y simplificó el seguimiento de entregas.<br>
+        <i>AV2:</i> Redactó el Sprint Planning 2, el backlog y la sección de líderes y colaboradores, y actualizó el Registro de Versiones y las conclusiones del informe.<br>
+        <i>TB2:</i> Completó el rol operario, las entregas del conductor, las notificaciones y las pantallas móviles, con pruebas y documentación de la API.<br>
+        <br>
         <b>Delgado Carrasco Schneider Carlos Alberto</b><br>
-        Documentó en el capítulo V los wireframes y mock-ups de landing, web y móvil, y agregó evidencias de pruebas, Swagger e insights de contribución.<br>
+        <i>AV1:</i> Apoyó en la elaboración y revisión del informe, verificando que la información técnica y las propuestas estuvieran documentadas.<br>
+        <i>TB1:</i> Documentó en el capítulo V los wireframes y mock-ups, y agregó evidencias de pruebas, Swagger e insights de contribución.<br>
+        <i>AV2:</i> Incorporó esas evidencias al capítulo VI y revisó la corrección de los artefactos previos.<br>
+        <i>TB2:</i> Agregó el indicador de solicitudes rechazadas al tablero, pruebas de ubicación de tanques y una vista previa del mapa.<br>
+        <br>
         <b>Lopez Goitia Carlos Alberto</b><br>
-        Incorporó al capítulo V los wireflows y mock-ups, y al capítulo VI las capturas de pruebas y ejecución.<br>
+        <i>AV1:</i> Cumplió tareas de documentación técnica: la conversión del README a PDF y los guiones de video del entregable.<br>
+        <i>TB1:</i> Incorporó al capítulo V los wireflows y mock-ups, y al capítulo VI las capturas de pruebas y ejecución.<br>
+        <i>AV2:</i> Documentó la evidencia de servicios y de despliegue del Sprint 2, y redactó los guiones de los videos About-the-Product y About-the-Team.<br>
+        <i>TB2:</i> Completó el monitoreo MQTT, los estados del pedido en el tablero, los filtros de solicitudes, el control de propiedad de las órdenes y la corrección del mapa.<br>
+        <br>
         <b>Rodriguez Parco Joseph Pablo</b><br>
-        Colaboró en la redacción del informe, documentando el trabajo de los web services del Sprint 1.<br>
-        <b>Guerrero Vasquez Jhon Danny</b><br>
-        Actualizó su perfil de integrante en el capítulo I, contribuyo con el frontend y la validación del landing para que todo funcione correctamente. Además que ayudo en la creación del canvas.<br>
+        <i>AV1:</i> Cumplió la documentación de IAM en el capítulo IV y agregó sus datos en la carátula y en la tabla de integrantes.<br>
+        <i>TB1:</i> Colaboró en la redacción del informe, documentando el trabajo de los web services del Sprint 1.<br>
+        <i>AV2:</i> Documentó los web services del Sprint 2, su documentación en Swagger y la evidencia de la versión desplegada.<br>
+        <i>TB2:</i> Planificó las tareas móviles y registró su verificación, completó los flujos de acceso, reposición, perfil, inicio y clientes, y documentó la evidencia móvil en el informe.<br>
         <br>
-        <b>AV2</b><br>
-        <b>Bonifacio Jaramillo Samuel Jesus</b><br>
-        Redactó y revisó la evidencia del Sprint 2 en el capítulo VI, incluyendo desarrollo, pruebas, ejecución y despliegue de las nuevas versiones.<br>
-        <b>Castro Pariona Jefferson Ernesto</b><br>
-        Documentó la nueva versión de la landing page y colaboró en la redacción de las secciones de despliegue y de entrevistas de validación.<br>
-        <b>Mejia Aliaga Katherine Maryory</b><br>
-        Redactó el diseño, el registro y la evaluación según heurísticas de las entrevistas de validación, y revisó la coherencia del informe actualizado.<br>
-        <b>Ponce Perales Alberto Alejandro</b><br>
-        Redactó el Sprint Planning 2, el backlog y los apartados de líderes y colaboradores, y actualizó el registro de versiones y las conclusiones del informe.<br>
-        <b>Delgado Carrasco Schneider Carlos Alberto</b><br>
-        Incorporó al capítulo VI las evidencias de desarrollo, pruebas y ejecución del Sprint 2, y revisó la corrección de los artefactos previos.<br>
-        <b>Lopez Goitia Carlos Alberto</b><br>
-        Documentó la evidencia de servicios y de despliegue del Sprint 2, y redactó los scripts de los videos About-the-Product y About-the-Team.<br>
-        <b>Rodriguez Parco Joseph Pablo</b><br>
-        Documentó los web services del Sprint 2, su documentación en Swagger y la evidencia de la nueva versión desplegada.<br>
         <b>Guerrero Vasquez Jhon Danny</b><br>
-        Documentó la validación de la nueva versión del frontend, de la landing page y de las demás aplicaciones del alcance, y colaboró en la actualización de los Student Outcome.<br>
+        <i>AV1:</i> Colaboró en la documentación y en el análisis del frontend.<br>
+        <i>TB1:</i> Actualizó su perfil en el capítulo I, contribuyó con el frontend y la validación de la landing, y ayudó en la creación del canvas.<br>
+        <i>AV2:</i> Documentó esa validación y colaboró en la actualización de los Student Outcome.<br>
+        <i>TB2:</i> Realización de dispositivo IoT & Configuración de sensores.
         <br>
-        <b>TB2</b><br>
-        <b>Castro Pariona Jefferson Ernesto</b><br>
-        Durante el Sprint 3, documenté los avances finales de la landing page y colaboré en la actualización del informe, especialmente en las evidencias de validación y en la sección Student Outcome. Además, revisé la coherencia entre los artefactos, el producto y los objetivos del entregable para que la información pudiera ser comprendida por lectores que no participaron directamente en el desarrollo.<br>
       </td>
       <td>
         <b>AV1</b><br>
-        La elaboración y revisión colaborativa del informe permitió al equipo fortalecer su capacidad para prevenir, estructurar, redactar y presentar información técnica de forma clara, ordenada, coherente y comprensible para diferentes rangos de audiencia.<br>
+        El equipo incorporó a un nuevo integrante, organizó los entregables y elaboró y revisó el informe de forma colaborativa.<br>
         <b>TB1</b><br>
-        Los capítulos V y VI, con los ajustes de I y II, dejaron por escrito el diseño, las pruebas y el despliegue para un lector que no vio el código.<br>
+        El Sprint Planning fijó la meta y las tareas del Sprint 1; el equipo entregó el diseño, la primera versión desplegada y su evidencia, y registró las tareas que quedaron pendientes.<br>
         <b>AV2</b><br>
-        El Sprint 2, las entrevistas de validación y los videos dejaron por escrito el avance del producto, las pruebas, el despliegue y la evaluación con usuarios para un lector que no participó en el sprint.
-        <br>
+        El equipo actualizó el producto y el informe del Sprint 2. No quedaron registradas actas ni estimaciones, y las entrevistas de validación siguen pendientes.<br>
         <b>TB2</b><br>
-        El aporte escrito durante el Sprint 3 permitió consolidar la documentación final de la landing page, las evidencias de validación y los Student Outcome. La revisión y organización de estos contenidos ayudó a presentar el cierre del proyecto de forma ordenada, coherente y comprensible para diferentes rangos de audiencia.
+        En el Sprint 3 se completaron en <code>main</code> el rol operario, la alineación móvil y las mejoras web, y se actualizó el informe. Falta registrar la planificación y asegurar tareas verificables para todos.<br>
       </td>
     </tr>
   </tbody>
